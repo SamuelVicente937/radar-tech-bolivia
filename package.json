@@ -14,6 +14,7 @@
     "typecheck": "bun run --filter \"*\" typecheck",
     "test": "bun run --filter \"*\" test",
     "build": "bun run --filter \"*\" build",
+    "scrape": "bun run --filter @radar/api scrape",
     "db:migrate": "bun run --filter @radar/api db:migrate",
     "db:deploy": "bun run --filter @radar/api db:deploy"
   },

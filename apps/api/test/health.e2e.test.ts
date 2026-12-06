@@ -40,7 +40,7 @@ describe('GET /health', () => {
   it('returns 503 with db down when the database is unreachable', async () => {
     // Port 1 is never a Postgres server, so the ping really fails (no mocks).
     app = await createApp(
-      new AppConfig({ databaseUrl: 'postgresql://radar:radar@127.0.0.1:1/radar', port: 0 }),
+      AppConfig.fromEnv().with({ databaseUrl: 'postgresql://radar:radar@127.0.0.1:1/radar' }),
     );
 
     const res = await request(app.getHttpServer()).get('/health');

@@ -19,7 +19,7 @@ Plataforma que **recolecta ofertas de empleo tech en Bolivia**, las **procesa co
 
 | # | Fuente | Tipo | Estado | Notas |
 |---|--------|------|--------|-------|
-| 1 | **Get on Board** | API pública `GET https://www.getonbrd.com/api/v0/search/jobs` | ✅ Fuente principal | Params: `query`, `country_code` (ISO alpha-3, ej. `CHL` → probar `BOL`), `page`, `per_page` (1–120), `lang`, `remote`. Aparentemente sin auth para búsqueda; **confirmar en su doc** antes de usar. Existe sandbox `https://sandbox.getonbrd.dev`. Pocas ofertas *en* Bolivia → incluir también remotas LATAM abiertas a Bolivia. |
+| 1 | **Get on Board** | API pública `GET https://www.getonbrd.com/api/v0/search/jobs` | ✅ Fuente principal | Params: `query`, `country_code` (ISO **alpha-2**: `BO`; `BOL` devuelve 422), `page`, `per_page` (1–120), `lang`, `remote`, `expand`. Sin auth (confirmado en su OpenAPI). Existe sandbox `https://sandbox.getonbrd.dev`. `country_code=BO` ya devuelve las remotas abiertas a Bolivia. **Términos de uso con condiciones** → ver `docs/adr/0002-getonbrd-source.md`. |
 | 2 | **TopTrabajos** (`toptrabajos.com/bo/empleos`) | Scraping HTML | ✅ Segunda fuente | robots.txt permite `/empleos`; **prohíbe** `/ofertas-de-trabajo/`, `/api/`, `/empresa/`, `/perfil`. Tiene `sitemap.xml`. Revisar términos de uso antes. |
 | 3 | **Computrabajo Bolivia** (`bo.computrabajo.com`) | Scraping HTML | ⚠️ Pendiente | No se pudo leer su robots.txt. **No scrapear hasta revisarlo manualmente** junto con sus términos. |
 | 4 | LinkedIn / Jooble / Indeed | — | ❌ No scrapear | Prohíben scraping. Solo vía **importación manual CSV** (ver 5.4). |
@@ -459,7 +459,7 @@ bun run worker        # procesa la cola con el LLM configurado
 
 ## 14. Pendientes por verificar manualmente
 
-- [ ] Confirmar en la doc oficial de Get on Board que `/search/jobs` no requiere token, los límites de uso y si `country_code=BOL` funciona.
+- [x] Confirmar en la doc oficial de Get on Board que `/search/jobs` no requiere token, los límites de uso y si `country_code=BOL` funciona. → Sin token, sin rate limit documentado, se usa `BO` (alpha-2). Ver ADR 0002.
 - [ ] Leer los términos de uso de TopTrabajos.
 - [ ] Revisar el robots.txt y los términos de Computrabajo Bolivia antes de decidir si se incluye.
 - [ ] Probar qué modelo de Ollama rinde mejor en la RTX disponible (calidad del JSON vs. velocidad).
