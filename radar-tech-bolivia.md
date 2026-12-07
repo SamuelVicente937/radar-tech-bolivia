@@ -462,7 +462,7 @@ bun run worker        # procesa la cola con el LLM configurado
 - [x] Confirmar en la doc oficial de Get on Board que `/search/jobs` no requiere token, los límites de uso y si `country_code=BOL` funciona. → Sin token, sin rate limit documentado, se usa `BO` (alpha-2). Ver ADR 0002.
 - [ ] Leer los términos de uso de TopTrabajos.
 - [ ] Revisar el robots.txt y los términos de Computrabajo Bolivia antes de decidir si se incluye.
-- [ ] Probar qué modelo de Ollama rinde mejor en la RTX disponible (calidad del JSON vs. velocidad).
+- [x] Probar qué modelo de Ollama rinde mejor en la RTX disponible (calidad del JSON vs. velocidad). → `qwen3.5:9b` (Q4): 59/59 válidas, ~5 s por oferta. Ver ADR 0003.
 
 ---
 
