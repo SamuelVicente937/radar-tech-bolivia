@@ -1,0 +1,27 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Prisma generated client
+apps/api/src/generated/
+
+# Environment and local data
+.env
+.env.*
+!.env.example
+*.log
+
+# Never commit CVs or personal data
+uploads/
+*.pdf
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local agent tooling
+.atl/

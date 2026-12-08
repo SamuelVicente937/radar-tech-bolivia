@@ -1,0 +1,29 @@
+{
+  "name": "radar-tech-bolivia",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter \"./apps/*\" dev",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "bun run --filter \"*\" typecheck",
+    "test": "bun run --filter \"*\" test",
+    "build": "bun run --filter \"*\" build",
+    "db:migrate": "bun run --filter @radar/api db:migrate",
+    "db:deploy": "bun run --filter @radar/api db:deploy"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

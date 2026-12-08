@@ -1,0 +1,103 @@
+generator client {
+  provider        = "prisma-client"
+  output          = "../src/generated/prisma"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  extensions = [vector]
+}
+
+enum Seniority {
+  INTERN
+  JUNIOR
+  MID
+  SENIOR
+  LEAD
+  UNKNOWN
+}
+
+enum Modality {
+  ONSITE
+  HYBRID
+  REMOTE
+  UNKNOWN
+}
+
+enum ProcStatus {
+  PENDING
+  PROCESSING
+  DONE
+  FAILED
+}
+
+model RawJob {
+  id          String     @id @default(cuid())
+  source      String
+  externalId  String
+  url         String
+  payload     Json
+  contentHash String
+  status      ProcStatus @default(PENDING)
+  error       String?
+  fetchedAt   DateTime
+  job         Job?
+
+  @@unique([source, externalId])
+  @@index([status])
+}
+
+model Company {
+  id   String @id @default(cuid())
+  name String @unique
+  jobs Job[]
+}
+
+model Job {
+  id             String                       @id @default(cuid())
+  rawJobId       String                       @unique
+  rawJob         RawJob                       @relation(fields: [rawJobId], references: [id])
+  title          String
+  companyId      String?
+  company        Company?                     @relation(fields: [companyId], references: [id])
+  city           String? // "La Paz" | "Santa Cruz" | "Cochabamba" | ... | null
+  country        String                       @default("BO")
+  seniority      Seniority                    @default(UNKNOWN)
+  modality       Modality                     @default(UNKNOWN)
+  isInternship   Boolean                      @default(false)
+  salaryMin      Int?
+  salaryMax      Int?
+  salaryCurrency String? // "BOB" | "USD"
+  summary        String? // short AI-generated summary (never the original description)
+  url            String
+  publishedAt    DateTime?
+  // HNSW index "Job_embedding_hnsw_idx" lives in SQL only (see docs/adr/0001-prisma-7.md):
+  // remove the DROP INDEX Prisma adds to new migrations.
+  embedding      Unsupported("vector(1024)")?
+  duplicateOfId  String?
+  skills         JobSkill[]
+  createdAt      DateTime                     @default(now())
+
+  @@index([publishedAt])
+  @@index([city])
+}
+
+model Skill {
+  id       String     @id @default(cuid())
+  slug     String     @unique // "react", "nestjs", "postgresql"
+  name     String // "React"
+  category String // "frontend" | "backend" | "db" | "cloud" | "data" | "ai" | "soft" | "other"
+  aliases  String[]
+  jobs     JobSkill[]
+}
+
+model JobSkill {
+  jobId    String
+  skillId  String
+  required Boolean @default(true) // required vs nice-to-have
+  job      Job     @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  skill    Skill   @relation(fields: [skillId], references: [id])
+
+  @@id([jobId, skillId])
+}
