@@ -1,6 +1,7 @@
 import type { INestApplication } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
 import { AppModule } from '../../src/app.module';
+import { TTL_CACHE_OPTIONS, type TtlCacheOptions } from '../../src/common/ttl-cache.interceptor';
 import { PrismaService } from '../../src/prisma/prisma.service';
 
 export interface TestApp {
@@ -8,9 +9,23 @@ export interface TestApp {
   prisma: PrismaService;
 }
 
+export interface TestAppOptions {
+  /** Turns the /stats cache off, for tests that compare results before and after a change. */
+  disableCache?: boolean;
+}
+
+const NO_CACHE: TtlCacheOptions = { ttlMs: 0, maxEntries: 1, now: () => Date.now() };
+
 /** Boots the real AppModule (same modules as main.ts) against the dev database. */
-export async function createTestApp(configure?: (app: INestApplication) => void): Promise<TestApp> {
-  const moduleRef = await Test.createTestingModule({ imports: [AppModule] }).compile();
+export async function createTestApp(
+  configure?: (app: INestApplication) => void,
+  options: TestAppOptions = {},
+): Promise<TestApp> {
+  const builder = Test.createTestingModule({ imports: [AppModule] });
+  if (options.disableCache) {
+    builder.overrideProvider(TTL_CACHE_OPTIONS).useValue(NO_CACHE);
+  }
+  const moduleRef = await builder.compile();
   const app = moduleRef.createNestApplication({ logger: false });
   configure?.(app);
   await app.init();
