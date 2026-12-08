@@ -10,6 +10,8 @@
     "typecheck": "bun run db:generate && tsc -p tsconfig.json",
     "test": "bun run db:generate && bun --env-file=../../.env test",
     "scrape": "bun --env-file=../../.env src/scrape.ts",
+    "process": "bun --env-file=../../.env src/process.ts",
+    "worker": "bun --env-file=../../.env src/worker.ts",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy"
@@ -24,6 +26,7 @@
     "@radar/shared": "workspace:*",
     "pg": "^8.23.1",
     "pg-boss": "^12.41.0",
+    "pino": "^10.4.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
     "zod": "^4.6.7"

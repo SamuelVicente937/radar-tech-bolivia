@@ -2,8 +2,9 @@ import { Injectable, type OnModuleDestroy, type OnModuleInit } from '@nestjs/com
 import { PgBoss } from 'pg-boss';
 import { AppConfig } from '../config/app-config';
 import { type ProcessRawJobPayload, QUEUE } from './queue.constants';
+import { ensureQueues } from './queue.setup';
 
-/** pg-boss producer. Workers (Phase 3) consume the same queues from another process. */
+/** pg-boss producer. The worker process (worker.ts) consumes the same queues. */
 @Injectable()
 export class QueueService implements OnModuleInit, OnModuleDestroy {
   private readonly boss: PgBoss;
@@ -20,10 +21,7 @@ export class QueueService implements OnModuleInit, OnModuleDestroy {
 
   async onModuleInit(): Promise<void> {
     await this.boss.start();
-    if (!(await this.boss.getQueue(QUEUE.PROCESS_RAW_JOB))) {
-      // "short": at most one queued job per singletonKey, so re-enqueueing a raw job is a no-op.
-      await this.boss.createQueue(QUEUE.PROCESS_RAW_JOB, { policy: 'short' });
-    }
+    await ensureQueues(this.boss);
   }
 
   async onModuleDestroy(): Promise<void> {
