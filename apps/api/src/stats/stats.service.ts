@@ -7,6 +7,7 @@ import {
   type ByCityResponse,
   type CompaniesQuery,
   type CompaniesResponse,
+  type CompanyCount,
   type SalariesResponse,
   type SalaryCurrency,
   type SkillCategory,
@@ -103,7 +104,10 @@ export class StatsService {
 
     return {
       totalJobs,
-      items: skills.map((skill) => ({ ...skill, percent: percent(skill.count, totalJobs) })),
+      items: skills.map(({ id: _internalId, ...skill }) => ({
+        ...skill,
+        percent: percent(skill.count, totalJobs),
+      })),
     };
   }
 
@@ -220,32 +224,24 @@ export class StatsService {
   }
 
   async companies(query: CompaniesQuery): Promise<CompaniesResponse> {
-    const groups = await this.prisma.job.groupBy({
-      by: ['companyId'],
-      where: { ...buildJobWhere({}), companyId: { not: null } },
-      _count: { companyId: true },
-      orderBy: [{ _count: { companyId: 'desc' } }, { companyId: 'asc' }],
-      take: query.limit,
-    });
-
-    const ids = groups.flatMap((group) => (group.companyId ? [group.companyId] : []));
-    const companies = await this.prisma.company.findMany({
-      where: { id: { in: ids } },
-      select: { id: true, name: true },
-    });
-    const names = new Map(companies.map((company) => [company.id, company.name]));
-
-    const items = groups
-      .flatMap((group) => {
-        const name = group.companyId ? names.get(group.companyId) : undefined;
-        return name ? [{ name, count: group._count.companyId }] : [];
-      })
-      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+    // Ties are broken by name inside SQL, so the LIMIT cut is deterministic.
+    const items = await this.prisma.$queryRaw<CompanyCount[]>`
+      SELECT c.name, count(*)::int AS count
+      FROM "Job" j
+      JOIN "Company" c ON c.id = j."companyId"
+      WHERE j."duplicateOfId" IS NULL
+      GROUP BY c.id, c.name
+      ORDER BY count DESC, c.name ASC
+      LIMIT ${query.limit}`;
 
     return { items };
   }
 
-  /** Skills ranked by how many matching (non-duplicate) jobs ask for them. */
+  /**
+   * Skills ranked by how many matching (non-duplicate) jobs ask for them, ties broken by name.
+   * Every group is ranked before the limit applies, so ties at the cut are resolved by name
+   * too; the skill catalog is small enough for that.
+   */
   private async rankSkills(
     filters: JobFilters,
     limit: number,
@@ -255,8 +251,6 @@ export class StatsService {
       by: ['skillId'],
       where: { job: buildJobWhere(filters), ...(category ? { skill: { category } } : {}) },
       _count: { skillId: true },
-      orderBy: [{ _count: { skillId: 'desc' } }, { skillId: 'asc' }],
-      take: limit,
     });
     if (groups.length === 0) return [];
 
@@ -271,6 +265,7 @@ export class StatsService {
         const skill = byId.get(group.skillId);
         return skill ? [{ ...skill, count: group._count.skillId }] : [];
       })
-      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+      .slice(0, limit);
   }
 }

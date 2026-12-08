@@ -72,9 +72,9 @@ describe('GET /stats/top-skills', () => {
     const { status, body } = await topSkills('');
 
     expect(status).toBe(200);
-    const response = TopSkillsResponse.parse(body);
-    expect(response.totalJobs).toBe(4);
-    expect(response.items).toEqual([
+    // Compare the raw body: parsing would strip unexpected keys (e.g. internal ids).
+    expect(TopSkillsResponse.parse(body).totalJobs).toBe(4);
+    expect((body as TopSkillsResponse).items).toEqual([
       { slug: data.skillSlug('React'), name: 'React', category: 'frontend', count: 3, percent: 75 },
       {
         slug: data.skillSlug('NestJS'),
@@ -126,6 +126,16 @@ describe('GET /stats/top-skills', () => {
     const { body } = await topSkills('limit=1');
 
     expect(ranking(body)).toEqual([['React', 3]]);
+  });
+
+  it('breaks ties by skill name before applying the limit', async () => {
+    const day = (offset: number) =>
+      new Date(Date.now() - offset * DAY_MS).toISOString().slice(0, 10);
+
+    // React and NestJS tie at 2 in this range; React was created first.
+    const { body } = await topSkills(`from=${day(30)}&to=${day(0)}&limit=1`);
+
+    expect(ranking(body)).toEqual([['NestJS', 2]]);
   });
 
   it('rejects an unknown category with 400', async () => {
