@@ -9,6 +9,7 @@ const DOCUMENTED_PATHS = [
   '/jobs',
   '/jobs/{id}',
   '/jobs/{id}/similar',
+  '/match',
   '/stats/overview',
   '/stats/top-skills',
   '/stats/trends',
@@ -41,7 +42,7 @@ describe('Swagger docs', () => {
     expect(res.text).toContain('swagger-ui');
   });
 
-  it('documents every endpoint of section 8 except /match', async () => {
+  it('documents every endpoint of section 8', async () => {
     const res = await request(ctx.app.getHttpServer()).get('/docs-json');
 
     expect(res.status).toBe(200);

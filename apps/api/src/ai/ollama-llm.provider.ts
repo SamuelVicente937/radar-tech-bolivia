@@ -1,6 +1,7 @@
 import { ExtractedJob } from '@radar/shared';
 import { z } from 'zod';
 import { ExtractionError, type LlmProvider } from './ai.types';
+import { buildCvExtractionMessages, cvExtractionJsonSchema, ExtractedCv } from './cv-prompts';
 import {
   buildExtractionMessages,
   buildRetryMessage,
@@ -17,25 +18,26 @@ export interface OllamaLlmOptions {
   fetchFn?: typeof fetch;
 }
 
-type Validation = { ok: true; job: ExtractedJob } | { ok: false; error: string };
+type Validation<T> = { ok: true; value: T } | { ok: false; error: string };
 
-function validate(raw: string): Validation {
+function validate<T>(schema: z.ZodType<T>, raw: string): Validation<T> {
   let json: unknown;
   try {
     json = JSON.parse(raw);
   } catch {
     return { ok: false, error: 'The answer is not valid JSON.' };
   }
-  const parsed = ExtractedJob.safeParse(json);
+  const parsed = schema.safeParse(json);
   return parsed.success
-    ? { ok: true, job: parsed.data }
+    ? { ok: true, value: parsed.data }
     : { ok: false, error: z.prettifyError(parsed.error) };
 }
 
 /** Extraction through Ollama's /api/chat with schema-constrained output and one corrective retry. */
 export class OllamaLlmProvider implements LlmProvider {
   readonly name = 'ollama';
-  private readonly schema = extractionJsonSchema();
+  private readonly jobSchema = extractionJsonSchema();
+  private readonly cvSchema = cvExtractionJsonSchema();
   private readonly timeoutMs: number;
   private readonly fetchFn: typeof fetch;
 
@@ -44,23 +46,33 @@ export class OllamaLlmProvider implements LlmProvider {
     this.fetchFn = opts.fetchFn ?? fetch;
   }
 
-  async extractJob(text: string): Promise<ExtractedJob> {
-    const messages = buildExtractionMessages(text);
-    const first = await this.chat(messages);
-    const firstResult = validate(first);
-    if (firstResult.ok) return firstResult.job;
+  extractJob(text: string): Promise<ExtractedJob> {
+    return this.extract(ExtractedJob, this.jobSchema, buildExtractionMessages(text));
+  }
 
-    const retry = await this.chat([
-      ...messages,
-      { role: 'assistant', content: first },
-      buildRetryMessage(firstResult.error),
-    ]);
-    const retryResult = validate(retry);
-    if (retryResult.ok) return retryResult.job;
+  extractCv(text: string): Promise<ExtractedCv> {
+    return this.extract(ExtractedCv, this.cvSchema, buildCvExtractionMessages(text));
+  }
+
+  private async extract<T>(
+    schema: z.ZodType<T>,
+    format: Record<string, unknown>,
+    messages: ChatMessage[],
+  ): Promise<T> {
+    const first = await this.chat(messages, format);
+    const firstResult = validate(schema, first);
+    if (firstResult.ok) return firstResult.value;
+
+    const retry = await this.chat(
+      [...messages, { role: 'assistant', content: first }, buildRetryMessage(firstResult.error)],
+      format,
+    );
+    const retryResult = validate(schema, retry);
+    if (retryResult.ok) return retryResult.value;
     throw new ExtractionError(`LLM output failed validation after retry: ${retryResult.error}`);
   }
 
-  private async chat(messages: ChatMessage[]): Promise<string> {
+  private async chat(messages: ChatMessage[], format: Record<string, unknown>): Promise<string> {
     const res = await this.fetchFn(`${this.opts.baseUrl}/api/chat`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
@@ -69,7 +81,7 @@ export class OllamaLlmProvider implements LlmProvider {
         model: this.opts.model,
         stream: false,
         think: false,
-        format: this.schema,
+        format,
         options: { temperature: 0 },
         messages,
       }),

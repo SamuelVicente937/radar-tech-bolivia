@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'bun:test';
 import type { ExtractedJob } from '@radar/shared';
 import { EMBEDDING_DIMENSIONS, ExtractionError } from './ai.types';
-import { MockEmbeddingProvider } from './mock.providers';
+import { cvExtractionJsonSchema, type ExtractedCv } from './cv-prompts';
+import { MockEmbeddingProvider, MockLlmProvider } from './mock.providers';
 import { OllamaEmbeddingProvider } from './ollama-embedding.provider';
 import { OllamaLlmProvider } from './ollama-llm.provider';
 import { extractionJsonSchema } from './prompts';
@@ -82,6 +83,48 @@ describe('OllamaLlmProvider', () => {
 
     await expect(llm(failing).extractJob('p')).rejects.toThrow('responded 404: model not found');
     expect(count).toBe(1);
+  });
+});
+
+describe('OllamaLlmProvider.extractCv', () => {
+  const CV: ExtractedCv = {
+    role: 'Desarrollador Frontend',
+    summary: 'Frontend con React.',
+    skills: ['React', 'TypeScript'],
+  };
+
+  it('returns the parsed CV extraction and sends the CV schema with the CV as last message', async () => {
+    const calls: Call[] = [];
+
+    const cv = await llm(scriptedChat([JSON.stringify(CV)], calls)).extractCv('my cv');
+
+    expect(cv).toEqual(CV);
+    expect(calls).toHaveLength(1);
+    expect(calls[0]?.body.think).toBe(false);
+    expect(calls[0]?.body.format).toEqual(cvExtractionJsonSchema());
+    expect(calls[0]?.body.messages.at(-1)).toEqual({ role: 'user', content: 'my cv' });
+  });
+
+  it('retries once with the validation error, then throws an ExtractionError', async () => {
+    const calls: Call[] = [];
+    const invalid = JSON.stringify({ role: 'x', summary: 'y', skills: 'React' });
+
+    const promise = llm(scriptedChat([invalid, invalid], calls)).extractCv('cv');
+
+    await expect(promise).rejects.toBeInstanceOf(ExtractionError);
+    expect(calls).toHaveLength(2);
+    expect(calls[1]?.body.messages.at(-1)?.content).toContain('skills');
+  });
+});
+
+describe('MockLlmProvider.extractCv', () => {
+  it('returns the first line as role and every listed segment as a skill candidate', async () => {
+    const cv = await new MockLlmProvider().extractCv(
+      'Ana Pérez\nSkills: React, Spring Boot; Docker\n• Git',
+    );
+
+    expect(cv.role).toBe('Ana Pérez');
+    expect(cv.skills).toEqual(['Ana Pérez', 'Skills', 'React', 'Spring Boot', 'Docker', 'Git']);
   });
 });
 

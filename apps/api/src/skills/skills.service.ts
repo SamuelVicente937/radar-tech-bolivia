@@ -1,15 +1,16 @@
 import { Injectable, type OnModuleInit } from '@nestjs/common';
-import catalogJson from '../../../../data/skills-catalog.json';
 import { PrismaService } from '../prisma/prisma.service';
 import { SkillCatalog } from './skill-catalog';
 
-/** Loads data/skills-catalog.json and keeps the Skill table in sync with it. */
+/** Keeps the Skill table in sync with the skills catalog (data/skills-catalog.json). */
 @Injectable()
 export class SkillsService implements OnModuleInit {
-  readonly catalog = SkillCatalog.fromJson(catalogJson);
   private idBySlug = new Map<string, string>();
 
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    readonly catalog: SkillCatalog,
+  ) {}
 
   async onModuleInit(): Promise<void> {
     const rows = await this.prisma.$transaction(
