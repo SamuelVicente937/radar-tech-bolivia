@@ -67,7 +67,8 @@ export function EmptyState({ title, hint, action, className }: EmptyStateProps) 
 
 function describeError(error: unknown): string {
   if (error instanceof ApiError) {
-    if (error.status === 404) return 'No encontramos lo que buscas.';
+    if (error.status === 404)
+      return 'No encontramos lo que buscas: puede que ya no esté disponible.';
     if (error.status === 400)
       return 'Algún filtro tiene un valor inválido. Revísalo y vuelve a intentarlo.';
     return `La API respondió con un error (${error.status}).`;
@@ -82,12 +83,14 @@ interface ErrorStateProps {
 }
 
 export function ErrorState({ error, onRetry, className }: ErrorStateProps) {
+  // Retrying a 4xx gives the same answer; only offer it for network and server errors.
+  const canRetry = !(error instanceof ApiError && error.status < 500);
   return (
     <StateBox className={cn('border-aguayo-scarlet/50 dark:border-aguayo-scarlet/60', className)}>
       <p role="alert" className="font-medium text-aguayo-scarlet dark:text-red-300">
         {describeError(error)}
       </p>
-      {onRetry && (
+      {onRetry && canRetry && (
         <button
           type="button"
           onClick={onRetry}
