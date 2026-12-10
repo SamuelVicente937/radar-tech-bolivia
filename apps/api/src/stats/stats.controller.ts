@@ -5,6 +5,7 @@ import {
   CompaniesQuery,
   CompaniesResponse,
   SalariesResponse,
+  StatsFiltersQuery,
   StatsOverview,
   TopSkillsQuery,
   TopSkillsResponse,
@@ -21,6 +22,7 @@ import { StatsService } from './stats.service';
 type TopSkillsQueryParams = TopSkillsQuery;
 type TrendsQueryParams = TrendsQuery;
 type CompaniesQueryParams = CompaniesQuery;
+type StatsFiltersQueryParams = StatsFiltersQuery;
 
 @ApiTags('stats')
 @Controller('stats')
@@ -29,10 +31,16 @@ export class StatsController {
   constructor(private readonly stats: StatsService) {}
 
   @Get('overview')
-  @ApiOperation({ summary: 'Total jobs and companies, remote share and jobs of the last 7 days' })
+  @ApiOperation({
+    summary: 'Total jobs and companies, jobs per modality and jobs of the last 7 days',
+  })
+  @ApiZodQuery(StatsFiltersQuery)
   @ApiZodResponse(StatsOverview)
-  overview(): Promise<StatsOverview> {
-    return this.stats.overview();
+  @ApiBadRequestResponse({ description: 'Invalid query parameters' })
+  overview(
+    @Query(new ZodValidationPipe(StatsFiltersQuery)) query: StatsFiltersQueryParams,
+  ): Promise<StatsOverview> {
+    return this.stats.overview(query);
   }
 
   @Get('top-skills')
@@ -59,9 +67,13 @@ export class StatsController {
 
   @Get('by-city')
   @ApiOperation({ summary: 'Jobs per city with the top skills of each one' })
+  @ApiZodQuery(StatsFiltersQuery)
   @ApiZodResponse(ByCityResponse)
-  byCity(): Promise<ByCityResponse> {
-    return this.stats.byCity();
+  @ApiBadRequestResponse({ description: 'Invalid query parameters' })
+  byCity(
+    @Query(new ZodValidationPipe(StatsFiltersQuery)) query: StatsFiltersQueryParams,
+  ): Promise<ByCityResponse> {
+    return this.stats.byCity(query);
   }
 
   @Get('salaries')

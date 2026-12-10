@@ -1,17 +1,19 @@
 import { Injectable } from '@nestjs/common';
 import {
   CITY_TOP_SKILLS,
+  MODALITY,
   SALARY_CURRENCY,
   SENIORITY,
   TRENDS_TOP_SKILLS,
   type ByCityResponse,
   type CompaniesQuery,
   type CompaniesResponse,
-  type CompanyCount,
+  type ModalityCounts,
   type SalariesResponse,
   type SalaryCurrency,
   type SkillCategory,
   type SkillCount,
+  type StatsFiltersQuery,
   type StatsOverview,
   type TopSkillsQuery,
   type TopSkillsResponse,
@@ -19,7 +21,6 @@ import {
   type TrendsResponse,
   type WeekPoint,
 } from '@radar/shared';
-import { Prisma } from '../generated/prisma/client';
 import { buildJobWhere, type JobFilters } from '../jobs/job-filters';
 import { PrismaService } from '../prisma/prisma.service';
 
@@ -27,23 +28,6 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const WEEK_MS = 7 * DAY_MS;
 const SENIORITY_ORDER: readonly string[] = Object.values(SENIORITY);
 const CURRENCIES: readonly string[] = Object.values(SALARY_CURRENCY);
-
-interface WeekCountRow {
-  week: string;
-  count: number;
-}
-
-interface SkillWeekCountRow extends WeekCountRow {
-  skillId: string;
-}
-
-interface CitySkillRow {
-  city: string | null;
-  slug: string;
-  name: string;
-  category: string;
-  count: number;
-}
 
 function percent(part: number, total: number): number {
   return total === 0 ? 0 : Math.round((part / total) * 1000) / 10;
@@ -66,9 +50,8 @@ function toIsoDate(date: Date): string {
   return date.toISOString().slice(0, 10);
 }
 
-/** Every week in the window, filling weeks without rows with 0. */
-function fillWeeks(weeks: readonly string[], rows: readonly WeekCountRow[]): WeekPoint[] {
-  const counts = new Map(rows.map((row) => [row.week, row.count]));
+/** Every week in the window, filling weeks without jobs with 0. */
+function fillWeeks(weeks: readonly string[], counts: ReadonlyMap<string, number>): WeekPoint[] {
   return weeks.map((week) => ({ weekStart: week, count: counts.get(week) ?? 0 }));
 }
 
@@ -76,22 +59,28 @@ function fillWeeks(weeks: readonly string[], rows: readonly WeekCountRow[]): Wee
 export class StatsService {
   constructor(private readonly prisma: PrismaService) {}
 
-  async overview(): Promise<StatsOverview> {
-    const where = buildJobWhere({});
+  async overview(query: StatsFiltersQuery): Promise<StatsOverview> {
+    const where = buildJobWhere(query);
     const weekAgo = new Date(Date.now() - WEEK_MS);
 
-    const [totalJobs, remoteJobs, jobsLastWeek, totalCompanies] = await Promise.all([
-      this.prisma.job.count({ where }),
-      this.prisma.job.count({ where: { ...where, modality: 'REMOTE' } }),
-      this.prisma.job.count({ where: { ...where, publishedAt: { gte: weekAgo } } }),
+    const [modalityGroups, jobsLastWeek, totalCompanies] = await Promise.all([
+      this.prisma.job.groupBy({ by: ['modality'], where, _count: { _all: true } }),
+      this.prisma.job.count({ where: { AND: [where, { publishedAt: { gte: weekAgo } }] } }),
       this.prisma.company.count({ where: { jobs: { some: where } } }),
     ]);
+
+    const modality = Object.fromEntries(
+      Object.values(MODALITY).map((value) => [value, 0]),
+    ) as ModalityCounts;
+    for (const group of modalityGroups) modality[group.modality] = group._count._all;
+    const totalJobs = Object.values(modality).reduce((total, count) => total + count, 0);
 
     return {
       totalJobs,
       totalCompanies,
-      remotePercent: percent(remoteJobs, totalJobs),
+      remotePercent: percent(modality.REMOTE, totalJobs),
       jobsLastWeek,
+      modality,
     };
   }
 
@@ -116,69 +105,67 @@ export class StatsService {
     const weeks = Array.from({ length: query.weeks }, (_, index) =>
       toIsoDate(new Date(firstWeek.getTime() + index * WEEK_MS)),
     );
+    const filters: JobFilters = { city: query.city, seniority: query.seniority, from: firstWeek };
 
-    const [jobRows, topSkills] = await Promise.all([
-      this.prisma.$queryRaw<WeekCountRow[]>`
-        SELECT to_char(date_trunc('week', "publishedAt"), 'YYYY-MM-DD') AS week,
-               count(*)::int AS count
-        FROM "Job"
-        WHERE "duplicateOfId" IS NULL AND "publishedAt" >= ${firstWeek}
-        GROUP BY 1`,
-      this.rankSkills({ from: firstWeek }, TRENDS_TOP_SKILLS),
+    const [jobs, topSkills] = await Promise.all([
+      this.prisma.job.findMany({
+        where: buildJobWhere(filters),
+        select: { publishedAt: true, skills: { select: { skillId: true } } },
+      }),
+      this.rankSkills(filters, TRENDS_TOP_SKILLS),
     ]);
 
-    const skillRows =
-      topSkills.length === 0
-        ? []
-        : await this.prisma.$queryRaw<SkillWeekCountRow[]>`
-            SELECT js."skillId" AS "skillId",
-                   to_char(date_trunc('week', j."publishedAt"), 'YYYY-MM-DD') AS week,
-                   count(*)::int AS count
-            FROM "JobSkill" js
-            JOIN "Job" j ON j.id = js."jobId"
-            WHERE j."duplicateOfId" IS NULL
-              AND j."publishedAt" >= ${firstWeek}
-              AND js."skillId" IN (${Prisma.join(topSkills.map((skill) => skill.id))})
-            GROUP BY 1, 2`;
+    const jobCounts = new Map<string, number>();
+    const skillCounts = new Map<string, Map<string, number>>();
+    for (const job of jobs) {
+      if (!job.publishedAt) continue;
+      const week = toIsoDate(weekStart(job.publishedAt.getTime()));
+      jobCounts.set(week, (jobCounts.get(week) ?? 0) + 1);
+      for (const { skillId } of job.skills) {
+        const perWeek = skillCounts.get(skillId) ?? new Map<string, number>();
+        perWeek.set(week, (perWeek.get(week) ?? 0) + 1);
+        skillCounts.set(skillId, perWeek);
+      }
+    }
 
     return {
-      jobs: fillWeeks(weeks, jobRows),
+      jobs: fillWeeks(weeks, jobCounts),
       skills: topSkills.map((skill) => ({
         slug: skill.slug,
         name: skill.name,
-        points: fillWeeks(
-          weeks,
-          skillRows.filter((row) => row.skillId === skill.id),
-        ),
+        points: fillWeeks(weeks, skillCounts.get(skill.id) ?? new Map()),
       })),
     };
   }
 
-  async byCity(): Promise<ByCityResponse> {
-    const [cityGroups, skillRows] = await Promise.all([
-      this.prisma.job.groupBy({
-        by: ['city'],
-        where: buildJobWhere({}),
-        _count: { _all: true },
-      }),
-      this.prisma.$queryRaw<CitySkillRow[]>`
-        SELECT j.city, s.slug, s.name, s.category, count(*)::int AS count
-        FROM "JobSkill" js
-        JOIN "Job" j ON j.id = js."jobId"
-        JOIN "Skill" s ON s.id = js."skillId"
-        WHERE j."duplicateOfId" IS NULL
-        GROUP BY j.city, s.slug, s.name, s.category
-        ORDER BY count DESC, s.name ASC`,
-    ]);
+  async byCity(query: StatsFiltersQuery): Promise<ByCityResponse> {
+    const jobs = await this.prisma.job.findMany({
+      where: buildJobWhere(query),
+      select: {
+        city: true,
+        skills: { select: { skill: { select: { slug: true, name: true, category: true } } } },
+      },
+    });
 
-    const items = cityGroups
-      .map((group) => ({
-        city: group.city,
-        count: group._count._all,
-        topSkills: skillRows
-          .filter((row) => row.city === group.city)
-          .slice(0, CITY_TOP_SKILLS)
-          .map(({ slug, name, category, count }) => ({ slug, name, category, count })),
+    const cities = new Map<string | null, { count: number; skills: Map<string, SkillCount> }>();
+    for (const job of jobs) {
+      const entry = cities.get(job.city) ?? { count: 0, skills: new Map<string, SkillCount>() };
+      entry.count += 1;
+      for (const { skill } of job.skills) {
+        const current = entry.skills.get(skill.slug) ?? { ...skill, count: 0 };
+        current.count += 1;
+        entry.skills.set(skill.slug, current);
+      }
+      cities.set(job.city, entry);
+    }
+
+    const items = [...cities.entries()]
+      .map(([city, entry]) => ({
+        city,
+        count: entry.count,
+        topSkills: [...entry.skills.values()]
+          .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+          .slice(0, CITY_TOP_SKILLS),
       }))
       .sort(
         (a, b) =>
@@ -224,15 +211,28 @@ export class StatsService {
   }
 
   async companies(query: CompaniesQuery): Promise<CompaniesResponse> {
-    // Ties are broken by name inside SQL, so the LIMIT cut is deterministic.
-    const items = await this.prisma.$queryRaw<CompanyCount[]>`
-      SELECT c.name, count(*)::int AS count
-      FROM "Job" j
-      JOIN "Company" c ON c.id = j."companyId"
-      WHERE j."duplicateOfId" IS NULL
-      GROUP BY c.id, c.name
-      ORDER BY count DESC, c.name ASC
-      LIMIT ${query.limit}`;
+    const { limit, ...filters } = query;
+    const groups = await this.prisma.job.groupBy({
+      by: ['companyId'],
+      where: { AND: [buildJobWhere(filters), { companyId: { not: null } }] },
+      _count: { _all: true },
+    });
+
+    const ids = groups.flatMap((group) => (group.companyId ? [group.companyId] : []));
+    const companies = await this.prisma.company.findMany({
+      where: { id: { in: ids } },
+      select: { id: true, name: true },
+    });
+    const names = new Map(companies.map((company) => [company.id, company.name]));
+
+    // Rank every company before the limit, so ties at the cut are broken by name.
+    const items = groups
+      .flatMap((group) => {
+        const name = group.companyId ? names.get(group.companyId) : undefined;
+        return name ? [{ name, count: group._count._all }] : [];
+      })
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+      .slice(0, limit);
 
     return { items };
   }
