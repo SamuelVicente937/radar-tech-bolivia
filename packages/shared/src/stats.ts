@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { SALARY_CURRENCY, SENIORITY } from './extracted-job';
+import { MODALITY, SALARY_CURRENCY, SENIORITY } from './extracted-job';
 import {
   DATE_RANGE_ERROR,
   FromDateParam,
@@ -31,7 +31,27 @@ export const CITY_TOP_SKILLS = 5;
 export const COMPANIES_LIMIT_DEFAULT = 10;
 export const COMPANIES_LIMIT_MAX = 50;
 
+// --- Shared dashboard filters ---
+
+/** Global dashboard filters accepted by most stats endpoints. */
+const statsFilterShape = {
+  city: OptionalTextParam,
+  seniority: z.enum(SENIORITY).optional(),
+  from: FromDateParam.optional(),
+  to: ToDateParam.optional(),
+};
+
+export const StatsFiltersQuery = z
+  .object(statsFilterShape)
+  .refine(isValidDateRange, DATE_RANGE_ERROR);
+
+export type StatsFiltersQuery = z.infer<typeof StatsFiltersQuery>;
+
 // --- /stats/overview ---
+
+export const ModalityCounts = z.record(z.enum(MODALITY), z.number().int());
+
+export type ModalityCounts = z.infer<typeof ModalityCounts>;
 
 export const StatsOverview = z.object({
   totalJobs: z.number().int(),
@@ -39,6 +59,8 @@ export const StatsOverview = z.object({
   /** Share of jobs with REMOTE modality, 0-100 with one decimal. */
   remotePercent: z.number(),
   jobsLastWeek: z.number().int(),
+  /** Number of jobs per modality; the values add up to `totalJobs`. */
+  modality: ModalityCounts,
 });
 
 export type StatsOverview = z.infer<typeof StatsOverview>;
@@ -47,11 +69,8 @@ export type StatsOverview = z.infer<typeof StatsOverview>;
 
 export const TopSkillsQuery = z
   .object({
-    city: OptionalTextParam,
-    seniority: z.enum(SENIORITY).optional(),
+    ...statsFilterShape,
     category: z.enum(SKILL_CATEGORY).optional(),
-    from: FromDateParam.optional(),
-    to: ToDateParam.optional(),
     limit: limitParam(TOP_SKILLS_LIMIT_DEFAULT, TOP_SKILLS_LIMIT_MAX),
   })
   .refine(isValidDateRange, DATE_RANGE_ERROR);
@@ -84,7 +103,10 @@ export type TopSkillsResponse = z.infer<typeof TopSkillsResponse>;
 
 // --- /stats/trends ---
 
+/** Trends take their window from `weeks`, so only city and seniority filter them. */
 export const TrendsQuery = z.object({
+  city: statsFilterShape.city,
+  seniority: statsFilterShape.seniority,
   weeks: limitParam(TRENDS_WEEKS_DEFAULT, TRENDS_WEEKS_MAX),
 });
 
@@ -148,9 +170,12 @@ export type SalariesResponse = z.infer<typeof SalariesResponse>;
 
 // --- /stats/companies ---
 
-export const CompaniesQuery = z.object({
-  limit: limitParam(COMPANIES_LIMIT_DEFAULT, COMPANIES_LIMIT_MAX),
-});
+export const CompaniesQuery = z
+  .object({
+    ...statsFilterShape,
+    limit: limitParam(COMPANIES_LIMIT_DEFAULT, COMPANIES_LIMIT_MAX),
+  })
+  .refine(isValidDateRange, DATE_RANGE_ERROR);
 
 export type CompaniesQuery = z.infer<typeof CompaniesQuery>;
 

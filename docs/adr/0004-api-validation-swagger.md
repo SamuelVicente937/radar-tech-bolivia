@@ -34,6 +34,7 @@ Phase 4 exposes the endpoints of spec §8 (all but `/match`). The spec allows Zo
 - `/jobs/:id/similar` ranks by cosine distance (`<=>`). It excludes the job itself and the job it duplicates. A job without an embedding gets an empty list.
 - `/stats/trends` returns the last 12 weeks (Monday-based, UTC) by default, filling empty weeks with 0.
 - `/stats/salaries` groups by seniority and currency, because BOB and USD amounts cannot be mixed.
+- Phase 5: the dashboard's global filters (`city`, `seniority`, `from`, `to`, schema `StatsFiltersQuery`) apply to `overview`, `top-skills`, `by-city` and `companies`. `trends` takes only `city` and `seniority`, since `weeks` sets its window. All of them filter through `buildJobWhere`, so a filter means the same thing on every endpoint. `overview` also returns `modality`, the number of jobs per modality.
 
 ## Consequences
 

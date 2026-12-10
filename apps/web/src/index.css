@@ -1,3 +1,93 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Base: Uyuni salt flat by day, altiplano indigo by night. */
+  --color-salar: #f3f5f7;
+  --color-ink: #14213d;
+  --color-night: #0e1630;
+  --color-night-raised: #17223f;
+  --color-night-line: #2a3658;
+
+  /* Aguayo accents (the woven Andean cloth): the only saturated colors in the UI. */
+  --color-aguayo-magenta: #c2185b;
+  --color-aguayo-saffron: #e8a33d;
+  --color-aguayo-teal: #12807a;
+  --color-aguayo-scarlet: #c8322e;
+  --color-aguayo-indigo: #3949ab;
+}
+
+/* The one decorative element: a woven band of uneven stripes under the header. */
+@utility aguayo-band {
+  height: 6px;
+  background: linear-gradient(
+    90deg,
+    var(--color-aguayo-magenta) 0 17%,
+    var(--color-aguayo-saffron) 17% 21%,
+    var(--color-aguayo-teal) 21% 43%,
+    var(--color-aguayo-scarlet) 43% 47%,
+    var(--color-aguayo-indigo) 47% 62%,
+    var(--color-aguayo-saffron) 62% 78%,
+    var(--color-aguayo-magenta) 78% 82%,
+    var(--color-aguayo-teal) 82% 100%
+  );
+}
+
+@utility font-wide {
+  font-stretch: 118%;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-salar text-ink dark:bg-night dark:text-slate-100;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-aguayo-indigo dark:outline-aguayo-saffron;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/*
+ * Chart colors, validated with the dataviz palette script against the panel surfaces
+ * (white in light mode, night-raised in dark mode). Recharts takes them as var() props.
+ * Modality order is remote, hybrid, onsite: teal and magenta never touch.
+ */
+:root {
+  --chart-series: #3d5bd9;
+  --chart-remote: #00a396;
+  --chart-hybrid: #3d5bd9;
+  --chart-onsite: #c2185b;
+  --chart-unknown: #94a3b8;
+  --chart-grid: #e2e8f0;
+  --chart-axis: #475569;
+  --chart-surface: #ffffff;
+}
+
+.dark {
+  --chart-series: #6f8cf0;
+  --chart-remote: #14a89a;
+  --chart-hybrid: #6f8cf0;
+  --chart-onsite: #e4508a;
+  --chart-unknown: #64748b;
+  --chart-grid: #2a3658;
+  --chart-axis: #a3b0c8;
+  --chart-surface: #17223f;
+}
