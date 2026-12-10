@@ -7,6 +7,7 @@ const IS_DEMO = import.meta.env.VITE_DEMO_MODE === 'true';
 const NAV_ITEMS = [
   { to: '/', label: 'Panorama', end: true },
   { to: '/jobs', label: 'Ofertas', end: false },
+  { to: '/match', label: 'Match de CV', end: false },
 ];
 
 function ThemeToggle() {

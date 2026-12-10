@@ -4,6 +4,7 @@ import {
   HealthResponse,
   JobDetail,
   JobsPage,
+  MatchResponse,
   SimilarJobsResponse,
   StatsOverview,
   TopSkillsResponse,
@@ -25,6 +26,37 @@ export class ApiError extends Error {
     super(message);
     this.name = 'ApiError';
   }
+}
+
+export const CV_INPUT = {
+  PDF: 'pdf',
+  TEXT: 'text',
+} as const;
+
+export interface PdfCvInput {
+  kind: typeof CV_INPUT.PDF;
+  file: Blob;
+}
+
+export interface TextCvInput {
+  kind: typeof CV_INPUT.TEXT;
+  text: string;
+}
+
+/** A CV for POST /match: a PDF upload or pasted text. */
+export type CvInput = PdfCvInput | TextCvInput;
+
+function matchRequestInit(cv: CvInput): RequestInit {
+  if (cv.kind === CV_INPUT.PDF) {
+    const form = new FormData();
+    form.append('file', cv.file);
+    return { method: 'POST', body: form };
+  }
+  return {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ text: cv.text }),
+  };
 }
 
 export interface TrendsFilters {
@@ -58,15 +90,23 @@ async function errorMessage(res: Response): Promise<string> {
 
 /** API client whose every response is validated with the shared Zod contracts. */
 export function createApiClient(baseUrl: string = API_URL, fetchFn: typeof fetch = fetch) {
-  async function get<TSchema extends z.ZodType>(
+  async function request<TSchema extends z.ZodType>(
+    url: string,
+    schema: TSchema,
+    init?: RequestInit,
+  ): Promise<z.output<TSchema>> {
+    const res = await fetchFn(url, init);
+    if (!res.ok) throw new ApiError(res.status, await errorMessage(res));
+    return schema.parse(await res.json());
+  }
+
+  function get<TSchema extends z.ZodType>(
     path: string,
     schema: TSchema,
     params: object = {},
   ): Promise<z.output<TSchema>> {
     const query = toSearchParams(params).toString();
-    const res = await fetchFn(`${baseUrl}${path}${query ? `?${query}` : ''}`);
-    if (!res.ok) throw new ApiError(res.status, await errorMessage(res));
-    return schema.parse(await res.json());
+    return request(`${baseUrl}${path}${query ? `?${query}` : ''}`, schema);
   }
 
   return {
@@ -80,6 +120,7 @@ export function createApiClient(baseUrl: string = API_URL, fetchFn: typeof fetch
     jobs: (search: JobsSearch) => get('/jobs', JobsPage, search),
     job: (id: string) => get(`/jobs/${encodeURIComponent(id)}`, JobDetail),
     similar: (id: string) => get(`/jobs/${encodeURIComponent(id)}/similar`, SimilarJobsResponse),
+    match: (cv: CvInput) => request(`${baseUrl}/match`, MatchResponse, matchRequestInit(cv)),
   };
 }
 

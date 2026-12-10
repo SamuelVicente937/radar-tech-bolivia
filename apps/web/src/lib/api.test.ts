@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'bun:test';
-import { ApiError, createApiClient, fetchHealth } from './api';
+import { ApiError, CV_INPUT, createApiClient, fetchHealth } from './api';
 
 function fakeFetch(status: number, body: unknown, calls: string[] = []): typeof fetch {
   return (async (input: string | URL | Request) => {
@@ -75,5 +75,51 @@ describe('createApiClient', () => {
     const api = createApiClient('http://api', fakeFetch(200, { totalJobs: 'many' }));
 
     await expect(api.overview({})).rejects.toThrow();
+  });
+});
+
+describe('createApiClient.match', () => {
+  const matchResponse = { cvSkills: [], items: [], topMissingSkills: [] };
+
+  function recordingFetch(status: number, body: unknown, requests: Request[]): typeof fetch {
+    return (async (input: string | URL | Request, init?: RequestInit) => {
+      requests.push(new Request(String(input), init));
+      return Response.json(body, { status });
+    }) as unknown as typeof fetch;
+  }
+
+  it('posts a PDF as multipart field "file"', async () => {
+    const requests: Request[] = [];
+    const api = createApiClient('http://api', recordingFetch(200, matchResponse, requests));
+    const pdf = new File(['%PDF-1.4'], 'cv.pdf', { type: 'application/pdf' });
+
+    const result = await api.match({ kind: CV_INPUT.PDF, file: pdf });
+
+    expect(result).toEqual(matchResponse);
+    expect(requests[0]?.url).toBe('http://api/match');
+    expect(requests[0]?.method).toBe('POST');
+    const form = await requests[0]!.formData();
+    expect((form.get('file') as File).name).toBe('cv.pdf');
+  });
+
+  it('posts plain text as JSON', async () => {
+    const requests: Request[] = [];
+    const api = createApiClient('http://api', recordingFetch(200, matchResponse, requests));
+
+    await api.match({ kind: CV_INPUT.TEXT, text: 'React, Docker' });
+
+    expect(requests[0]?.headers.get('content-type')).toBe('application/json');
+    expect(await requests[0]!.json()).toEqual({ text: 'React, Docker' });
+  });
+
+  it('throws an ApiError carrying the HTTP status', async () => {
+    const api = createApiClient('http://api', recordingFetch(415, { message: 'PDF only' }, []));
+
+    const error = await api
+      .match({ kind: CV_INPUT.TEXT, text: 'x' })
+      .catch((caught: unknown) => caught);
+
+    expect(error).toBeInstanceOf(ApiError);
+    expect((error as ApiError).status).toBe(415);
   });
 });
