@@ -49,6 +49,17 @@ export function formatDate(iso: string | null): string {
   return dateFormat.format(new Date(iso)).replace('.', '');
 }
 
+const weekFormat = new Intl.DateTimeFormat(LOCALE, {
+  day: 'numeric',
+  month: 'short',
+  timeZone: 'UTC',
+});
+
+/** A week start (`YYYY-MM-DD`, UTC Monday) as "16 nov". */
+export function formatWeek(isoDate: string): string {
+  return weekFormat.format(new Date(`${isoDate}T00:00:00.000Z`)).replace('.', '');
+}
+
 export function formatSalary(salary: ExtractedSalary): string | null {
   const { min, max, currency } = salary;
   if (min === null && max === null) return null;

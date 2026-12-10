@@ -64,3 +64,30 @@
     }
   }
 }
+
+/*
+ * Chart colors, validated with the dataviz palette script against the panel surfaces
+ * (white in light mode, night-raised in dark mode). Recharts takes them as var() props.
+ * Modality order is remote, hybrid, onsite: teal and magenta never touch.
+ */
+:root {
+  --chart-series: #3d5bd9;
+  --chart-remote: #00a396;
+  --chart-hybrid: #3d5bd9;
+  --chart-onsite: #c2185b;
+  --chart-unknown: #94a3b8;
+  --chart-grid: #e2e8f0;
+  --chart-axis: #475569;
+  --chart-surface: #ffffff;
+}
+
+.dark {
+  --chart-series: #6f8cf0;
+  --chart-remote: #14a89a;
+  --chart-hybrid: #6f8cf0;
+  --chart-onsite: #e4508a;
+  --chart-unknown: #64748b;
+  --chart-grid: #2a3658;
+  --chart-axis: #a3b0c8;
+  --chart-surface: #17223f;
+}

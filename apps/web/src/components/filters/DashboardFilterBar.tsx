@@ -21,7 +21,7 @@ export function DashboardFilterBar({ filters, cities, onChange }: DashboardFilte
   const noCities = cities.length === 0;
 
   return (
-    <div className="grid grid-cols-2 items-end gap-3 sm:grid-cols-4 lg:grid-cols-[repeat(4,minmax(0,1fr))_auto]">
+    <div className="grid grid-cols-2 items-start gap-3 sm:grid-cols-4 lg:grid-cols-[repeat(4,minmax(0,1fr))_auto]">
       <Field
         label="Ciudad"
         hint={noCities ? 'Todas las ofertas son remotas por ahora.' : undefined}
@@ -60,7 +60,7 @@ export function DashboardFilterBar({ filters, cities, onChange }: DashboardFilte
         <button
           type="button"
           onClick={() => onChange({})}
-          className="col-span-2 h-9 rounded-md px-3 text-sm font-medium text-slate-600 underline underline-offset-4 hover:text-ink sm:col-span-4 sm:justify-self-start lg:col-span-1 dark:text-slate-300 dark:hover:text-white"
+          className="col-span-2 h-9 self-end rounded-md px-3 text-sm font-medium text-slate-600 underline underline-offset-4 hover:text-ink sm:col-span-4 sm:justify-self-start lg:col-span-1 dark:text-slate-300 dark:hover:text-white"
         >
           Quitar filtros
         </button>

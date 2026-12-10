@@ -3,7 +3,9 @@ import {
   cityLabel,
   formatDate,
   formatNumber,
+  formatPercent,
   formatSalary,
+  formatWeek,
   MODALITY_LABEL,
   SENIORITY_LABEL,
 } from './format';
@@ -53,5 +55,18 @@ describe('labels', () => {
   it('has a Spanish label for every seniority and modality', () => {
     expect(SENIORITY_LABEL.MID).toBe('Semi senior');
     expect(MODALITY_LABEL.ONSITE).toBe('Presencial');
+  });
+});
+
+describe('formatWeek', () => {
+  it('shows the day and short month of a week start', () => {
+    expect(formatWeek('2026-11-16')).toBe('16 nov');
+  });
+});
+
+describe('formatPercent', () => {
+  it('uses a decimal comma and at most one decimal', () => {
+    expect(formatPercent(27.14)).toBe('27,1 %');
+    expect(formatPercent(100)).toBe('100 %');
   });
 });
