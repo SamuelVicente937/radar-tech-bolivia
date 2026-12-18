@@ -1,0 +1,2101 @@
+title,company,city,url,description,published_at
+Senior Data Engineer,Totora Soluciones,La Paz,https://example.com/radar-demo/empleos/001-senior-data-engineer,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Scala, SQL, Apache Airflow.
+Deseable: AWS, Snowflake.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-11
+Semi Senior Desarrollador Mobile,Pampa Data,Tarija,https://example.com/radar-demo/empleos/002-semi-senior-desarrollador-mobile,"Pampa Data es una empresa de educación que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Kotlin, REST APIs, Git.
+Deseable: Firebase, Android.
+Modalidad híbrida en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-27
+Senior Ingeniero Full Stack,Yungas Data,,https://example.com/radar-demo/empleos/003-senior-ingeniero-full-stack,"Yungas Data es una empresa de banca que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Vue, Spring Boot, PostgreSQL.
+Deseable: CI/CD, Docker.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-08
+Semi Senior Desarrollador Full Stack,Salar Software,La Paz,https://example.com/radar-demo/empleos/004-semi-senior-desarrollador-full-stack,"Salar Software es una empresa de retail que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Vue, Laravel, PostgreSQL.
+Deseable: Docker, CI/CD.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-04
+Junior Analista de BI,Chiquitano Labs,La Paz,https://example.com/radar-demo/empleos/005-junior-analista-de-bi,"Chiquitano Labs es una empresa de salud que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Tableau, Excel.
+Deseable: Python, Google Analytics.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-08
+Junior Ingeniero Full Stack,Salar Digital,Santa Cruz,https://example.com/radar-demo/empleos/006-junior-ingeniero-full-stack,"Salar Digital es una empresa de salud que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Vue, Django, MySQL.
+Deseable: CI/CD, Git.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-04
+Junior Ingeniero de Software Backend,Aguayo Digital,Santa Cruz,https://example.com/radar-demo/empleos/007-junior-ingeniero-de-software-backend,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, PostgreSQL, REST APIs.
+Deseable: Kafka, Docker.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-22
+Junior Ingeniero de IA,Kantuta Sistemas,Tarija,https://example.com/radar-demo/empleos/008-junior-ingeniero-de-ia,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, LLMs, NLP.
+Deseable: PostgreSQL, MLOps.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-02
+Junior Administrador de Sistemas,Charango Digital,,https://example.com/radar-demo/empleos/009-junior-administrador-de-sistemas,"Charango Digital es una empresa de energía que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Azure, Docker.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-07
+Senior Desarrollador de Soluciones con IA,Achachila Soluciones,La Paz,https://example.com/radar-demo/empleos/010-senior-desarrollador-de-soluciones-con-ia,"Achachila Soluciones es una empresa de energía que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con TypeScript, LLMs, OpenAI API.
+Deseable: Docker, MLOps.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-25
+Junior Project Manager TI,Achachila Sistemas,Tarija,https://example.com/radar-demo/empleos/011-junior-project-manager-ti,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: English, Teamwork.
+Modalidad híbrida en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-01
+Semi Senior Analista de Seguridad Informática,Chiquitano Digital,,https://example.com/radar-demo/empleos/012-semi-senior-analista-de-seguridad-informatica,"Chiquitano Digital es una empresa de fintech que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: English, Python.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-16
+Junior Consultor Salesforce,Chiquitano Digital,Sucre,https://example.com/radar-demo/empleos/013-junior-consultor-salesforce,"Chiquitano Digital es una empresa de fintech que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SAP, SQL, Communication.
+Deseable: CRM, English.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-12-13
+Semi Senior Soporte de Sistemas,Achachila Soluciones,Sucre,https://example.com/radar-demo/empleos/014-semi-senior-soporte-de-sistemas,"Achachila Soluciones es una empresa de energía que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, SQL, Problem Solving.
+Deseable: Teamwork, Docker.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-03
+Semi Senior Mobile Developer,Sajama Data,Santa Cruz,https://example.com/radar-demo/empleos/015-semi-senior-mobile-developer,"Sajama Data es una empresa de educación que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Flutter, REST APIs, Git.
+Deseable: iOS, Testing.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-11
+Junior Backend Developer,Salar Sistemas,Cochabamba,https://example.com/radar-demo/empleos/016-junior-backend-developer,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con C#, PostgreSQL, Microservices.
+Deseable: Docker, Redis.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-13
+Senior Especialista en Ciberseguridad,Yungas Software,,https://example.com/radar-demo/empleos/017-senior-especialista-en-ciberseguridad,"Yungas Software es una empresa de retail que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: English, Bash.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-11
+Senior Soporte de Sistemas,Yungas Software,La Paz,https://example.com/radar-demo/empleos/018-senior-soporte-de-sistemas,"Yungas Software es una empresa de retail que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Azure, Teamwork.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-25
+Junior Ingeniero de IA,Puna Sistemas,,https://example.com/radar-demo/empleos/019-junior-ingeniero-de-ia,"Puna Sistemas es una empresa de logística que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, LLMs, LangChain.
+Deseable: PostgreSQL, MLOps.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-09-21
+Junior Científico de Datos,Kantuta Sistemas,El Alto,https://example.com/radar-demo/empleos/020-junior-cientifico-de-datos,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, Machine Learning, PyTorch.
+Deseable: LLMs, Statistics.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-17
+Semi Senior Analista de Seguridad Informática,Pampa Labs,Oruro,https://example.com/radar-demo/empleos/021-semi-senior-analista-de-seguridad-informatica,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Python, English.
+Modalidad híbrida en Oruro.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-03
+Líder Técnico Ingeniero de Calidad,Aguayo Digital,Cochabamba,https://example.com/radar-demo/empleos/022-lider-tecnico-ingeniero-de-calidad,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Testing, Selenium, JavaScript.
+Deseable: CI/CD, Jira.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-24
+Semi Senior Especialista en Ciberseguridad,Salar Sistemas,La Paz,https://example.com/radar-demo/empleos/023-semi-senior-especialista-en-ciberseguridad,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: English, Bash.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-04
+Semi Senior Product Owner,Pampa Software,,https://example.com/radar-demo/empleos/024-semi-senior-product-owner,"Pampa Software es una empresa de logística que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: English, Teamwork.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-10
+Senior Full Stack Developer,Salar Sistemas,La Paz,https://example.com/radar-demo/empleos/025-senior-full-stack-developer,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Vue, Django, MongoDB.
+Deseable: Docker, TypeScript.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-24
+Pasante Especialista en Ciberseguridad,Mojeño Soluciones,,https://example.com/radar-demo/empleos/026-pasante-especialista-en-ciberseguridad,"Mojeño Soluciones es una empresa de seguros que busca un pasante para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Security, Linux, AWS.
+Deseable: Python, Bash.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-12-02
+Junior Administrador de Bases de Datos,Charango Digital,Santa Cruz,https://example.com/radar-demo/empleos/027-junior-administrador-de-bases-de-datos,"Charango Digital es una empresa de energía que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con PostgreSQL, SQL, Linux.
+Deseable: AWS, Bash.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-17
+Semi Senior Diseñador UX/UI,Sajama Data,La Paz,https://example.com/radar-demo/empleos/028-semi-senior-disenador-ux-ui,"Sajama Data es una empresa de educación que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: HTML, CSS.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-12
+Senior Ingeniero de Datos,Mojeño Soluciones,Tarija,https://example.com/radar-demo/empleos/029-senior-ingeniero-de-datos,"Mojeño Soluciones es una empresa de seguros que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Scala, SQL, Apache Airflow.
+Deseable: BigQuery, Docker.
+Modalidad híbrida en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-07
+Semi Senior Frontend Developer,Pampa Sistemas,,https://example.com/radar-demo/empleos/030-semi-senior-frontend-developer,"Pampa Sistemas es una empresa de logística que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Vue, JavaScript, Tailwind CSS.
+Deseable: Testing, Figma.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-13
+Junior Especialista en Marketing Digital,Aguayo Software,El Alto,https://example.com/radar-demo/empleos/031-junior-especialista-en-marketing-digital,"Aguayo Software es una empresa de retail que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: HubSpot, A/B Testing.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-26
+Senior Administrador de Sistemas,Yungas Labs,La Paz,https://example.com/radar-demo/empleos/032-senior-administrador-de-sistemas,"Yungas Labs es una empresa de logística que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Teamwork, Azure.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-22
+Senior Especialista en Ciberseguridad,Patujú Labs,Sucre,https://example.com/radar-demo/empleos/033-senior-especialista-en-ciberseguridad,"Patujú Labs es una empresa de retail que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Bash, Python.
+Modalidad híbrida en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-14
+Semi Senior Full Stack Developer,Totora Cloud,El Alto,https://example.com/radar-demo/empleos/034-semi-senior-full-stack-developer,"Totora Cloud es una empresa de salud que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Vue, Django, PostgreSQL.
+Deseable: TypeScript, AWS.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-28
+Senior Analista de Growth,Patujú Labs,,https://example.com/radar-demo/empleos/035-senior-analista-de-growth,"Patujú Labs es una empresa de retail que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: A/B Testing, HubSpot.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-13
+Semi Senior Consultor Salesforce,Patujú Labs,Santa Cruz,https://example.com/radar-demo/empleos/036-semi-senior-consultor-salesforce,"Patujú Labs es una empresa de retail que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con SAP, SQL, Communication.
+Deseable: English, CRM.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-22
+Senior Ingeniero DevOps,Patujú Sistemas,,https://example.com/radar-demo/empleos/037-senior-ingeniero-devops,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Google Cloud, Docker, GitHub Actions.
+Deseable: Terraform, Observability.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-06
+Semi Senior Técnico de Soporte TI,Aguayo Digital,,https://example.com/radar-demo/empleos/038-semi-senior-tecnico-de-soporte-ti,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Teamwork, Azure.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-09
+Senior Ingeniero de Datos,Salar Digital,La Paz,https://example.com/radar-demo/empleos/039-senior-ingeniero-de-datos,"Salar Digital es una empresa de salud que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Scala, SQL, Apache Spark.
+Deseable: AWS, Snowflake.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-08
+Junior Desarrollador de Soluciones con IA,Charango Labs,Santa Cruz,https://example.com/radar-demo/empleos/040-junior-desarrollador-de-soluciones-con-ia,"Charango Labs es una empresa de retail que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, LLMs, OpenAI API.
+Deseable: Docker, MLOps.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-12-14
+Senior Analista de BI,Achachila Sistemas,La Paz,https://example.com/radar-demo/empleos/041-senior-analista-de-bi,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con SQL, Power BI, Data Analysis.
+Deseable: Google Analytics, Statistics.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-17
+Líder Técnico Ingeniero de Software Backend,Yungas Tech,,https://example.com/radar-demo/empleos/042-lider-tecnico-ingeniero-de-software-backend,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Go, MySQL, Microservices.
+Deseable: Kafka, Git.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-02
+Semi Senior Ingeniero de Datos,Salar Labs,El Alto,https://example.com/radar-demo/empleos/043-semi-senior-ingeniero-de-datos,"Salar Labs es una empresa de fintech que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Python, SQL, dbt.
+Deseable: BigQuery, AWS.
+Modalidad híbrida en El Alto.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-11
+Semi Senior Técnico de Soporte TI,Aguayo Digital,La Paz,https://example.com/radar-demo/empleos/044-semi-senior-tecnico-de-soporte-ti,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Teamwork, Azure.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-10
+Junior QA Automation,Salar Labs,Santa Cruz,https://example.com/radar-demo/empleos/045-junior-qa-automation,"Salar Labs es una empresa de fintech que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Testing, Cypress, Java.
+Deseable: Git, Agile.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-03
+Junior Desarrollador de Apps Móviles,Patujú Sistemas,Sucre,https://example.com/radar-demo/empleos/046-junior-desarrollador-de-apps-moviles,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Swift, REST APIs, Git.
+Deseable: Android, Firebase.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-28
+Senior Ingeniero Full Stack,Charango Digital,Tarija,https://example.com/radar-demo/empleos/047-senior-ingeniero-full-stack,"Charango Digital es una empresa de energía que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Angular, NestJS, MySQL.
+Deseable: Git, TypeScript.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-29
+Senior Ingeniero de Calidad,Charango Data,La Paz,https://example.com/radar-demo/empleos/048-senior-ingeniero-de-calidad,"Charango Data es una empresa de agroindustria que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Testing, Cypress, Java.
+Deseable: CI/CD, Jira.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-10
+Senior Especialista en Marketing Digital,Salar Digital,,https://example.com/radar-demo/empleos/049-senior-especialista-en-marketing-digital,"Salar Digital es una empresa de salud que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: HubSpot, Excel.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-09-22
+Pasante Ingeniero Frontend,Totora Soluciones,Tarija,https://example.com/radar-demo/empleos/050-pasante-ingeniero-frontend,"Totora Soluciones es una empresa de educación que busca un pasante para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con React, JavaScript, Tailwind CSS.
+Deseable: Figma, Testing.
+Modalidad presencial en Tarija.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-11-07
+Semi Senior Desarrollador de Soluciones con IA,Charango Labs,La Paz,https://example.com/radar-demo/empleos/051-semi-senior-desarrollador-de-soluciones-con-ia,"Charango Labs es una empresa de retail que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con TypeScript, LLMs, NLP.
+Deseable: Docker, PostgreSQL.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-25
+Junior Administrador de Bases de Datos,Salar Tech,,https://example.com/radar-demo/empleos/052-junior-administrador-de-bases-de-datos,"Salar Tech es una empresa de energía que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL Server, SQL, Linux.
+Deseable: AWS, Security.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-09-24
+Senior Diseñador UX/UI,Salar Sistemas,,https://example.com/radar-demo/empleos/053-senior-disenador-ux-ui,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: Agile, HTML.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-04
+Senior Ingeniero DevOps,Aguayo Digital,La Paz,https://example.com/radar-demo/empleos/054-senior-ingeniero-devops,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Azure, Docker, GitLab CI.
+Deseable: Observability, Linux.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-12
+Semi Senior Frontend Developer,Patujú Labs,Santa Cruz,https://example.com/radar-demo/empleos/055-semi-senior-frontend-developer,"Patujú Labs es una empresa de retail que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Vue, JavaScript, CSS.
+Deseable: Testing, Figma.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-22
+Senior Ingeniero de Plataforma,Pampa Labs,El Alto,https://example.com/radar-demo/empleos/056-senior-ingeniero-de-plataforma,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Azure, Docker, GitLab CI.
+Deseable: Linux, Terraform.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-15
+Semi Senior Ingeniero Frontend,Salar Digital,,https://example.com/radar-demo/empleos/057-semi-senior-ingeniero-frontend,"Salar Digital es una empresa de salud que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Vue, JavaScript, CSS.
+Deseable: Testing, Git.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-05
+Junior Data Scientist,Kantuta Sistemas,Tarija,https://example.com/radar-demo/empleos/058-junior-data-scientist,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, Machine Learning, scikit-learn.
+Deseable: Statistics, SQL.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-12
+Semi Senior Ingeniero de Calidad,Kantuta Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/059-semi-senior-ingeniero-de-calidad,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Testing, Selenium, Java.
+Deseable: CI/CD, Agile.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-19
+Junior Product Designer,Chiquitano Digital,Santa Cruz,https://example.com/radar-demo/empleos/060-junior-product-designer,"Chiquitano Digital es una empresa de fintech que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: HTML, Agile.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-12-06
+Senior Ingeniero de Machine Learning,Yungas Digital,Tarija,https://example.com/radar-demo/empleos/061-senior-ingeniero-de-machine-learning,"Yungas Digital es una empresa de agroindustria que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, scikit-learn.
+Deseable: SQL, Statistics.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-25
+Líder Técnico Ingeniero de Software Backend,Chiquitano Labs,La Paz,https://example.com/radar-demo/empleos/062-lider-tecnico-ingeniero-de-software-backend,"Chiquitano Labs es una empresa de salud que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Node.js, PostgreSQL, REST APIs.
+Deseable: Git, Docker.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-10-10
+Junior Diseñador UX/UI,Tunari Digital,Santa Cruz,https://example.com/radar-demo/empleos/063-junior-disenador-ux-ui,"Tunari Digital es una empresa de agroindustria que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: HTML, CSS.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-25
+Senior Consultor SAP,Charango Labs,,https://example.com/radar-demo/empleos/064-senior-consultor-sap,"Charango Labs es una empresa de retail que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con SAP, SQL, Communication.
+Deseable: CRM, Excel.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-19
+Semi Senior Analista QA,Tunari Digital,Tarija,https://example.com/radar-demo/empleos/065-semi-senior-analista-qa,"Tunari Digital es una empresa de agroindustria que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Testing, Selenium, Python.
+Deseable: Jira, Git.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-02
+Senior Product Designer,Yungas Digital,,https://example.com/radar-demo/empleos/066-senior-product-designer,"Yungas Digital es una empresa de agroindustria que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: CSS, Agile.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-06
+Pasante Analista de Growth,Puna Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/067-pasante-analista-de-growth,"Puna Sistemas es una empresa de logística que busca un pasante para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: A/B Testing, HubSpot.
+Modalidad presencial en Santa Cruz.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-11-08
+Junior Diseñador UX/UI,Achachila Sistemas,El Alto,https://example.com/radar-demo/empleos/068-junior-disenador-ux-ui,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: Agile, CSS.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-29
+Senior Diseñador UX/UI,Mojeño Soluciones,,https://example.com/radar-demo/empleos/069-senior-disenador-ux-ui,"Mojeño Soluciones es una empresa de seguros que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: Agile, HTML.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-02
+Senior Desarrollador Frontend,Sajama Cloud,Santa Cruz,https://example.com/radar-demo/empleos/070-senior-desarrollador-frontend,"Sajama Cloud es una empresa de educación que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con React, JavaScript, CSS.
+Deseable: Next.js, Git.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-28
+Senior Data Analyst,Salar Digital,La Paz,https://example.com/radar-demo/empleos/071-senior-data-analyst,"Salar Digital es una empresa de salud que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con SQL, Looker, Excel.
+Deseable: Google Analytics, Python.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-22
+Semi Senior Desarrollador WordPress,Aguayo Software,Santa Cruz,https://example.com/radar-demo/empleos/072-semi-senior-desarrollador-wordpress,"Aguayo Software es una empresa de retail que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Laravel, MySQL, CSS.
+Deseable: Linux, SEO.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-02
+Senior Especialista en Marketing Digital,Yungas Software,La Paz,https://example.com/radar-demo/empleos/073-senior-especialista-en-marketing-digital,"Yungas Software es una empresa de retail que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: Excel, HubSpot.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-12
+Semi Senior Desarrollador Web PHP,Sajama Tech,Santa Cruz,https://example.com/radar-demo/empleos/074-semi-senior-desarrollador-web-php,"Sajama Tech es una empresa de seguros que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con WordPress, MySQL, JavaScript.
+Deseable: Linux, SEO.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-09
+Junior Ingeniero de Plataforma,Totora Digital,,https://example.com/radar-demo/empleos/075-junior-ingeniero-de-plataforma,"Totora Digital es una empresa de educación que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con AWS, Docker, CI/CD.
+Deseable: Bash, Observability.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-03
+Semi Senior Soporte de Sistemas,Patujú Sistemas,La Paz,https://example.com/radar-demo/empleos/076-semi-senior-soporte-de-sistemas,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Azure, Docker.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-10
+Semi Senior Técnico de Soporte TI,Yungas Tech,Potosí,https://example.com/radar-demo/empleos/077-semi-senior-tecnico-de-soporte-ti,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Azure, Docker.
+Modalidad híbrida en Potosí.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-02
+Senior Product Owner,Sajama Tech,,https://example.com/radar-demo/empleos/078-senior-product-owner,"Sajama Tech es una empresa de seguros que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: Teamwork, Data Analysis.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-03
+Junior Ingeniero de Software Backend,Totora Digital,Santa Cruz,https://example.com/radar-demo/empleos/079-junior-ingeniero-de-software-backend,"Totora Digital es una empresa de educación que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Go, MySQL, Microservices.
+Deseable: Redis, AWS.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-15
+Senior Científico de Datos,Aguayo Software,La Paz,https://example.com/radar-demo/empleos/080-senior-cientifico-de-datos,"Aguayo Software es una empresa de retail que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, scikit-learn.
+Deseable: SQL, Statistics.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-03
+Semi Senior Data Engineer,Chiquitano Labs,,https://example.com/radar-demo/empleos/081-semi-senior-data-engineer,"Chiquitano Labs es una empresa de salud que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Python, SQL, Apache Airflow.
+Deseable: BigQuery, Snowflake.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-02
+Senior Especialista en Ciberseguridad,Patujú Labs,Cochabamba,https://example.com/radar-demo/empleos/082-senior-especialista-en-ciberseguridad,"Patujú Labs es una empresa de retail que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: English, Bash.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-28
+Semi Senior Desarrollador Frontend,Yungas Digital,Santa Cruz,https://example.com/radar-demo/empleos/083-semi-senior-desarrollador-frontend,"Yungas Digital es una empresa de agroindustria que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con React, TypeScript, Tailwind CSS.
+Deseable: Next.js, Figma.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-31
+Junior Desarrollador Mobile,Yungas Labs,Santa Cruz,https://example.com/radar-demo/empleos/084-junior-desarrollador-mobile,"Yungas Labs es una empresa de logística que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Swift, REST APIs, Git.
+Deseable: iOS, Firebase.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-15
+Junior Ingeniero de Software Backend,Pampa Sistemas,,https://example.com/radar-demo/empleos/085-junior-ingeniero-de-software-backend,"Pampa Sistemas es una empresa de logística que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con PHP, MySQL, REST APIs.
+Deseable: Docker, Git.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-23
+Semi Senior Data Analyst,Sajama Tech,Santa Cruz,https://example.com/radar-demo/empleos/086-semi-senior-data-analyst,"Sajama Tech es una empresa de seguros que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con SQL, Power BI, Excel.
+Deseable: Python, Statistics.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-04
+Senior Analista Funcional ERP,Pampa Data,Santa Cruz,https://example.com/radar-demo/empleos/087-senior-analista-funcional-erp,"Pampa Data es una empresa de educación que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Salesforce, SQL, Communication.
+Deseable: English, Excel.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-31
+Semi Senior Analista de Growth,Sajama Data,,https://example.com/radar-demo/empleos/088-semi-senior-analista-de-growth,"Sajama Data es una empresa de educación que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: Excel, A/B Testing.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-05
+Senior Analista de Seguridad Informática,Kantuta Sistemas,,https://example.com/radar-demo/empleos/089-senior-analista-de-seguridad-informatica,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Bash, English.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-22
+Semi Senior Analista Funcional ERP,Sajama Data,,https://example.com/radar-demo/empleos/090-semi-senior-analista-funcional-erp,"Sajama Data es una empresa de educación que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con SAP, SQL, Communication.
+Deseable: CRM, Excel.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-24
+Semi Senior Desarrollador WordPress,Salar Tech,,https://example.com/radar-demo/empleos/091-semi-senior-desarrollador-wordpress,"Salar Tech es una empresa de energía que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con PHP, MySQL, HTML.
+Deseable: SEO, Linux.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-03
+Junior Project Manager TI,Sajama Tech,Cochabamba,https://example.com/radar-demo/empleos/092-junior-project-manager-ti,"Sajama Tech es una empresa de seguros que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: Data Analysis, Teamwork.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-02
+Semi Senior Analista de Growth,Sajama Tech,La Paz,https://example.com/radar-demo/empleos/093-semi-senior-analista-de-growth,"Sajama Tech es una empresa de seguros que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: A/B Testing, HubSpot.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-17
+Pasante Administrador de Sistemas,Salar Tech,Santa Cruz,https://example.com/radar-demo/empleos/094-pasante-administrador-de-sistemas,"Salar Tech es una empresa de energía que busca un pasante para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Linux, SQL, Problem Solving.
+Deseable: Azure, Teamwork.
+Modalidad híbrida en Santa Cruz.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-11-09
+Semi Senior Ingeniero de Calidad,Yungas Tech,Cochabamba,https://example.com/radar-demo/empleos/095-semi-senior-ingeniero-de-calidad,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Testing, Playwright, Java.
+Deseable: CI/CD, Jira.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-20
+Senior Analista de Seguridad Informática,Yungas Tech,Santa Cruz,https://example.com/radar-demo/empleos/096-senior-analista-de-seguridad-informatica,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Bash, Python.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-09
+Junior Analista de Datos,Sajama Tech,La Paz,https://example.com/radar-demo/empleos/097-junior-analista-de-datos,"Sajama Tech es una empresa de seguros que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Tableau, Data Analysis.
+Deseable: Google Analytics, Python.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-20
+Junior Ingeniero Full Stack,Kantuta Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/098-junior-ingeniero-full-stack,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Vue, Django, MongoDB.
+Deseable: AWS, Docker.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-20
+Pasante Desarrollador de Soluciones con IA,Patujú Sistemas,Cochabamba,https://example.com/radar-demo/empleos/099-pasante-desarrollador-de-soluciones-con-ia,"Patujú Sistemas es una empresa de telecomunicaciones que busca un pasante para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Python, LLMs, NLP.
+Deseable: Docker, MLOps.
+Modalidad presencial en Cochabamba.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-12-08
+Semi Senior Desarrollador WordPress,Sajama Cloud,Cochabamba,https://example.com/radar-demo/empleos/100-semi-senior-desarrollador-wordpress,"Sajama Cloud es una empresa de educación que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con WordPress, MySQL, JavaScript.
+Deseable: Git, Linux.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-06
+Junior Analista de Datos,Patujú Sistemas,,https://example.com/radar-demo/empleos/101-junior-analista-de-datos,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Power BI, Excel.
+Deseable: Python, Statistics.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-12
+Semi Senior Consultor Salesforce,Yungas Software,Santa Cruz,https://example.com/radar-demo/empleos/102-semi-senior-consultor-salesforce,"Yungas Software es una empresa de retail que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Salesforce, SQL, Communication.
+Deseable: Excel, English.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-19
+Líder Técnico QA Automation,Pampa Sistemas,La Paz,https://example.com/radar-demo/empleos/103-lider-tecnico-qa-automation,"Pampa Sistemas es una empresa de logística que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Testing, Playwright, Java.
+Deseable: Git, Jira.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-14
+Semi Senior Ingeniero de IA,Kantuta Sistemas,El Alto,https://example.com/radar-demo/empleos/104-semi-senior-ingeniero-de-ia,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Python, LLMs, LangChain.
+Deseable: MLOps, PostgreSQL.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-25
+Senior Desarrollador Frontend,Pampa Data,,https://example.com/radar-demo/empleos/105-senior-desarrollador-frontend,"Pampa Data es una empresa de educación que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Vue, TypeScript, Tailwind CSS.
+Deseable: Figma, Testing.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-12
+Junior Técnico de Soporte TI,Totora Cloud,,https://example.com/radar-demo/empleos/106-junior-tecnico-de-soporte-ti,"Totora Cloud es una empresa de salud que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Linux, Bash, Problem Solving.
+Deseable: Docker, Teamwork.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-05
+Junior Project Manager TI,Salar Software,,https://example.com/radar-demo/empleos/107-junior-project-manager-ti,"Salar Software es una empresa de retail que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Agile, Jira, Leadership.
+Deseable: Teamwork, English.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-29
+Junior Ingeniero de Calidad,Totora Soluciones,Santa Cruz,https://example.com/radar-demo/empleos/108-junior-ingeniero-de-calidad,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con QA, Playwright, Java.
+Deseable: Agile, CI/CD.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-28
+Semi Senior Desarrollador de Soluciones con IA,Yungas Software,Santa Cruz,https://example.com/radar-demo/empleos/109-semi-senior-desarrollador-de-soluciones-con-ia,"Yungas Software es una empresa de retail que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con TypeScript, LLMs, OpenAI API.
+Deseable: Docker, PostgreSQL.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-04
+Junior Especialista en Ciberseguridad,Pampa Data,La Paz,https://example.com/radar-demo/empleos/110-junior-especialista-en-ciberseguridad,"Pampa Data es una empresa de educación que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: Bash, English.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-10
+Senior Soporte de Sistemas,Illimani Digital,,https://example.com/radar-demo/empleos/111-senior-soporte-de-sistemas,"Illimani Digital es una empresa de salud que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Linux, Bash, Problem Solving.
+Deseable: Teamwork, Azure.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-08
+Junior Ingeniero de Plataforma,Ceibo Tech,Santa Cruz,https://example.com/radar-demo/empleos/112-junior-ingeniero-de-plataforma,"Ceibo Tech es una empresa de banca que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Azure, Kubernetes, CI/CD.
+Deseable: Observability, Linux.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-31
+Senior Analista de Datos,Sajama Data,,https://example.com/radar-demo/empleos/113-senior-analista-de-datos,"Sajama Data es una empresa de educación que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con SQL, Power BI, Excel.
+Deseable: Google Analytics, Python.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-14
+Senior Desarrollador Full Stack,Sajama Data,Cochabamba,https://example.com/radar-demo/empleos/114-senior-desarrollador-full-stack,"Sajama Data es una empresa de educación que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Angular, NestJS, MongoDB.
+Deseable: Docker, AWS.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-03
+Senior Analista de BI,Chiquitano Labs,Santa Cruz,https://example.com/radar-demo/empleos/115-senior-analista-de-bi,"Chiquitano Labs es una empresa de salud que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con SQL, Looker, Data Analysis.
+Deseable: Google Analytics, Statistics.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-07
+Líder Técnico Desarrollador Full Stack,Yungas Tech,La Paz,https://example.com/radar-demo/empleos/116-lider-tecnico-desarrollador-full-stack,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con React, NestJS, PostgreSQL.
+Deseable: Docker, AWS.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-11-16
+Junior Científico de Datos,Salar Digital,,https://example.com/radar-demo/empleos/117-junior-cientifico-de-datos,"Salar Digital es una empresa de salud que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, Machine Learning, scikit-learn.
+Deseable: SQL, Statistics.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-12-01
+Junior Analista de Seguridad Informática,Charango Digital,Santa Cruz,https://example.com/radar-demo/empleos/118-junior-analista-de-seguridad-informatica,"Charango Digital es una empresa de energía que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: English, Bash.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-04
+Semi Senior Ingeniero de Datos,Yungas Tech,Santa Cruz,https://example.com/radar-demo/empleos/119-semi-senior-ingeniero-de-datos,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Scala, SQL, Apache Airflow.
+Deseable: Docker, Snowflake.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-24
+Junior Ingeniero de Software Backend,Patujú Labs,Cochabamba,https://example.com/radar-demo/empleos/120-junior-ingeniero-de-software-backend,"Patujú Labs es una empresa de retail que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con PHP, MySQL, Microservices.
+Deseable: Redis, Docker.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-22
+Semi Senior Analista de Seguridad Informática,Pampa Labs,La Paz,https://example.com/radar-demo/empleos/121-semi-senior-analista-de-seguridad-informatica,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: English, Bash.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-04
+Semi Senior Desarrollador Web PHP,Kantuta Sistemas,La Paz,https://example.com/radar-demo/empleos/122-semi-senior-desarrollador-web-php,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Laravel, MySQL, HTML.
+Deseable: Linux, SEO.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-03
+Senior DBA,Pampa Data,Santa Cruz,https://example.com/radar-demo/empleos/123-senior-dba,"Pampa Data es una empresa de educación que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Oracle Database, SQL, Linux.
+Deseable: Bash, Security.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-22
+Junior Product Owner,Achachila Soluciones,,https://example.com/radar-demo/empleos/124-junior-product-owner,"Achachila Soluciones es una empresa de energía que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Agile, Jira, Leadership.
+Deseable: Data Analysis, English.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-10
+Semi Senior Desarrollador Mobile,Salar Labs,Santa Cruz,https://example.com/radar-demo/empleos/125-semi-senior-desarrollador-mobile,"Salar Labs es una empresa de fintech que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Swift, REST APIs, Git.
+Deseable: Android, Testing.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-03
+Junior Especialista en Ciberseguridad,Chiquitano Sistemas,Tarija,https://example.com/radar-demo/empleos/126-junior-especialista-en-ciberseguridad,"Chiquitano Sistemas es una empresa de agroindustria que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Python, English.
+Modalidad híbrida en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-15
+Senior Diseñador UX/UI,Sajama Data,Cochabamba,https://example.com/radar-demo/empleos/127-senior-disenador-ux-ui,"Sajama Data es una empresa de educación que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: Agile, HTML.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-17
+Semi Senior Especialista en Ciberseguridad,Aguayo Digital,Santa Cruz,https://example.com/radar-demo/empleos/128-semi-senior-especialista-en-ciberseguridad,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: English, Bash.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-17
+Semi Senior Consultor SAP,Salar Software,Potosí,https://example.com/radar-demo/empleos/129-semi-senior-consultor-sap,"Salar Software es una empresa de retail que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con SAP, SQL, Communication.
+Deseable: English, CRM.
+Modalidad presencial en Potosí.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-17
+Senior Ingeniero DevOps,Sajama Tech,La Paz,https://example.com/radar-demo/empleos/130-senior-ingeniero-devops,"Sajama Tech es una empresa de seguros que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Google Cloud, Kubernetes, GitLab CI.
+Deseable: Bash, Terraform.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-20
+Senior Analista de Growth,Salar Software,,https://example.com/radar-demo/empleos/131-senior-analista-de-growth,"Salar Software es una empresa de retail que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: HubSpot, A/B Testing.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-12
+Semi Senior Ingeniero Frontend,Chiquitano Labs,,https://example.com/radar-demo/empleos/132-semi-senior-ingeniero-frontend,"Chiquitano Labs es una empresa de salud que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Vue, JavaScript, CSS.
+Deseable: Git, Testing.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-13
+Semi Senior Analista QA,Pampa Labs,,https://example.com/radar-demo/empleos/133-semi-senior-analista-qa,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Testing, Cypress, JavaScript.
+Deseable: Jira, Agile.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-26
+Semi Senior Especialista en Ciberseguridad,Yungas Software,Cochabamba,https://example.com/radar-demo/empleos/134-semi-senior-especialista-en-ciberseguridad,"Yungas Software es una empresa de retail que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: English, Bash.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-02
+Pasante Analista Funcional ERP,Mojeño Soluciones,,https://example.com/radar-demo/empleos/135-pasante-analista-funcional-erp,"Mojeño Soluciones es una empresa de seguros que busca un pasante para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con SAP, SQL, Communication.
+Deseable: English, CRM.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-10-04
+Senior Analista QA,Yungas Data,Sucre,https://example.com/radar-demo/empleos/136-senior-analista-qa,"Yungas Data es una empresa de banca que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con QA, Cypress, Java.
+Deseable: Agile, CI/CD.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-26
+Semi Senior Desarrollador Mobile,Achachila Soluciones,La Paz,https://example.com/radar-demo/empleos/137-semi-senior-desarrollador-mobile,"Achachila Soluciones es una empresa de energía que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Kotlin, REST APIs, Git.
+Deseable: iOS, Firebase.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-21
+Semi Senior Desarrollador WordPress,Achachila Soluciones,,https://example.com/radar-demo/empleos/138-semi-senior-desarrollador-wordpress,"Achachila Soluciones es una empresa de energía que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con PHP, MySQL, HTML.
+Deseable: Git, Linux.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-03
+Líder Técnico Ingeniero de Calidad,Pampa Sistemas,Cochabamba,https://example.com/radar-demo/empleos/139-lider-tecnico-ingeniero-de-calidad,"Pampa Sistemas es una empresa de logística que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con QA, Selenium, Java.
+Deseable: Git, Agile.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-16
+Pasante DBA,Puna Sistemas,El Alto,https://example.com/radar-demo/empleos/140-pasante-dba,"Puna Sistemas es una empresa de logística que busca un pasante para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con MySQL, SQL, Linux.
+Deseable: Security, AWS.
+Modalidad híbrida en El Alto.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-11-18
+Junior Ingeniero Full Stack,Pampa Labs,Tarija,https://example.com/radar-demo/empleos/141-junior-ingeniero-full-stack,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Vue, Laravel, PostgreSQL.
+Deseable: Git, CI/CD.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-30
+Junior Data Analyst,Achachila Soluciones,La Paz,https://example.com/radar-demo/empleos/142-junior-data-analyst,"Achachila Soluciones es una empresa de energía que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Looker, Data Analysis.
+Deseable: Google Analytics, Python.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-22
+Semi Senior QA Automation,Achachila Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/143-semi-senior-qa-automation,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con QA, Cypress, JavaScript.
+Deseable: Jira, CI/CD.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-30
+Pasante Analista de Seguridad Informática,Patujú Sistemas,,https://example.com/radar-demo/empleos/144-pasante-analista-de-seguridad-informatica,"Patujú Sistemas es una empresa de telecomunicaciones que busca un pasante para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Security, Linux, Azure.
+Deseable: Bash, English.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-10-05
+Semi Senior Desarrollador Web PHP,Mojeño Soluciones,,https://example.com/radar-demo/empleos/145-semi-senior-desarrollador-web-php,"Mojeño Soluciones es una empresa de seguros que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Laravel, MySQL, CSS.
+Deseable: Git, Linux.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-05
+Senior Data Engineer,Ceibo Tech,La Paz,https://example.com/radar-demo/empleos/146-senior-data-engineer,"Ceibo Tech es una empresa de banca que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Scala, SQL, Apache Spark.
+Deseable: AWS, Docker.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-29
+Junior Ingeniero de Machine Learning,Achachila Sistemas,La Paz,https://example.com/radar-demo/empleos/147-junior-ingeniero-de-machine-learning,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, Machine Learning, TensorFlow.
+Deseable: SQL, MLOps.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-15
+Junior Analista de Seguridad Informática,Totora Soluciones,,https://example.com/radar-demo/empleos/148-junior-analista-de-seguridad-informatica,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: English, Python.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-22
+Senior Frontend Developer,Yungas Digital,Santa Cruz,https://example.com/radar-demo/empleos/149-senior-frontend-developer,"Yungas Digital es una empresa de agroindustria que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Angular, TypeScript, CSS.
+Deseable: Testing, Git.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-09-29
+Junior Consultor SAP,Chiquitano Digital,Sucre,https://example.com/radar-demo/empleos/150-junior-consultor-sap,"Chiquitano Digital es una empresa de fintech que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Salesforce, SQL, Communication.
+Deseable: Excel, CRM.
+Modalidad híbrida en Sucre.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-10
+Semi Senior Especialista en Ciberseguridad,Salar Tech,Santa Cruz,https://example.com/radar-demo/empleos/151-semi-senior-especialista-en-ciberseguridad,"Salar Tech es una empresa de energía que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Python, English.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-28
+Junior Analista de Seguridad Informática,Salar Tech,Cochabamba,https://example.com/radar-demo/empleos/152-junior-analista-de-seguridad-informatica,"Salar Tech es una empresa de energía que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: English, Python.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-19
+Pasante Data Scientist,Pampa Data,El Alto,https://example.com/radar-demo/empleos/153-pasante-data-scientist,"Pampa Data es una empresa de educación que busca un pasante para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Python, Machine Learning, pandas.
+Deseable: MLOps, SQL.
+Modalidad presencial en El Alto.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-10-08
+Semi Senior Ingeniero Frontend,Mojeño Soluciones,,https://example.com/radar-demo/empleos/154-semi-senior-ingeniero-frontend,"Mojeño Soluciones es una empresa de seguros que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con React, JavaScript, Tailwind CSS.
+Deseable: Git, Testing.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-29
+Líder Técnico Especialista en Ciberseguridad,Ceibo Digital,Cochabamba,https://example.com/radar-demo/empleos/155-lider-tecnico-especialista-en-ciberseguridad,"Ceibo Digital es una empresa de energía que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: Python, English.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-10-26
+Senior Analista de BI,Charango Digital,,https://example.com/radar-demo/empleos/156-senior-analista-de-bi,"Charango Digital es una empresa de energía que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con SQL, Tableau, Excel.
+Deseable: Statistics, Google Analytics.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-15
+Semi Senior Analista de BI,Totora Soluciones,Tarija,https://example.com/radar-demo/empleos/157-semi-senior-analista-de-bi,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con SQL, Tableau, Excel.
+Deseable: Python, Google Analytics.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-21
+Junior Consultor Salesforce,Patujú Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/158-junior-consultor-salesforce,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SAP, SQL, Communication.
+Deseable: English, CRM.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-12-10
+Junior Desarrollador Backend,Salar Digital,La Paz,https://example.com/radar-demo/empleos/159-junior-desarrollador-backend,"Salar Digital es una empresa de salud que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con C#, MongoDB, Microservices.
+Deseable: AWS, Docker.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-23
+Senior Administrador de Sistemas,Salar Software,La Paz,https://example.com/radar-demo/empleos/160-senior-administrador-de-sistemas,"Salar Software es una empresa de retail que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Linux, SQL, Problem Solving.
+Deseable: Docker, Teamwork.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-31
+Senior Desarrollador Web PHP,Yungas Data,Santa Cruz,https://example.com/radar-demo/empleos/161-senior-desarrollador-web-php,"Yungas Data es una empresa de banca que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con PHP, MySQL, JavaScript.
+Deseable: Git, SEO.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-26
+Semi Senior Ingeniero de Machine Learning,Chiquitano Digital,Sucre,https://example.com/radar-demo/empleos/162-semi-senior-ingeniero-de-machine-learning,"Chiquitano Digital es una empresa de fintech que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, scikit-learn.
+Deseable: Statistics, SQL.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-16
+Semi Senior Ingeniero de IA,Salar Sistemas,La Paz,https://example.com/radar-demo/empleos/163-semi-senior-ingeniero-de-ia,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con TypeScript, LLMs, OpenAI API.
+Deseable: PostgreSQL, FastAPI.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-24
+Semi Senior Desarrollador Full Stack,Salar Sistemas,,https://example.com/radar-demo/empleos/164-semi-senior-desarrollador-full-stack,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Vue, Laravel, MySQL.
+Deseable: CI/CD, Docker.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-17
+Pasante Administrador de Sistemas,Ceibo Digital,Santa Cruz,https://example.com/radar-demo/empleos/165-pasante-administrador-de-sistemas,"Ceibo Digital es una empresa de energía que busca un pasante para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Linux, SQL, Problem Solving.
+Deseable: Docker, Teamwork.
+Modalidad presencial en Santa Cruz.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-10-22
+Senior Ingeniero de Machine Learning,Salar Software,La Paz,https://example.com/radar-demo/empleos/166-senior-ingeniero-de-machine-learning,"Salar Software es una empresa de retail que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, pandas.
+Deseable: SQL, LLMs.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-10
+Semi Senior Analista de Growth,Charango Digital,Cochabamba,https://example.com/radar-demo/empleos/167-semi-senior-analista-de-growth,"Charango Digital es una empresa de energía que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: A/B Testing, HubSpot.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-13
+Semi Senior Product Owner,Sajama Data,Cochabamba,https://example.com/radar-demo/empleos/168-semi-senior-product-owner,"Sajama Data es una empresa de educación que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: Teamwork, Data Analysis.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-20
+Pasante Analista Funcional ERP,Kantuta Sistemas,,https://example.com/radar-demo/empleos/169-pasante-analista-funcional-erp,"Kantuta Sistemas es una empresa de retail que busca un pasante para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Salesforce, SQL, Communication.
+Deseable: CRM, English.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-09-28
+Semi Senior Ingeniero de Calidad,Charango Data,Santa Cruz,https://example.com/radar-demo/empleos/170-semi-senior-ingeniero-de-calidad,"Charango Data es una empresa de agroindustria que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con QA, Selenium, Python.
+Deseable: CI/CD, Agile.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-24
+Senior DevOps Engineer,Salar Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/171-senior-devops-engineer,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Azure, Docker, GitLab CI.
+Deseable: Linux, Bash.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-06
+Junior Desarrollador Web PHP,Salar Digital,Sucre,https://example.com/radar-demo/empleos/172-junior-desarrollador-web-php,"Salar Digital es una empresa de salud que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con PHP, MySQL, CSS.
+Deseable: SEO, Git.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-20
+Pasante Especialista en Ciberseguridad,Kantuta Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/173-pasante-especialista-en-ciberseguridad,"Kantuta Sistemas es una empresa de retail que busca un pasante para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Security, Linux, Azure.
+Deseable: Python, English.
+Modalidad híbrida en Santa Cruz.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-12-15
+Junior Ingeniero de IA,Ceibo Tech,Cochabamba,https://example.com/radar-demo/empleos/174-junior-ingeniero-de-ia,"Ceibo Tech es una empresa de banca que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con TypeScript, LLMs, OpenAI API.
+Deseable: PostgreSQL, FastAPI.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-24
+Semi Senior Analista de Datos,Pampa Data,La Paz,https://example.com/radar-demo/empleos/175-semi-senior-analista-de-datos,"Pampa Data es una empresa de educación que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con SQL, Power BI, Excel.
+Deseable: Python, Google Analytics.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-29
+Senior Desarrollador Web PHP,Charango Digital,,https://example.com/radar-demo/empleos/176-senior-desarrollador-web-php,"Charango Digital es una empresa de energía que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con WordPress, MySQL, JavaScript.
+Deseable: SEO, Linux.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-02
+Senior Desarrollador Web PHP,Yungas Tech,Santa Cruz,https://example.com/radar-demo/empleos/177-senior-desarrollador-web-php,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Laravel, MySQL, HTML.
+Deseable: SEO, Linux.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-09-21
+Senior Técnico de Soporte TI,Ceibo Digital,Cochabamba,https://example.com/radar-demo/empleos/178-senior-tecnico-de-soporte-ti,"Ceibo Digital es una empresa de energía que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Teamwork, Docker.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-03
+Pasante Analista de Growth,Salar Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/179-pasante-analista-de-growth,"Salar Sistemas es una empresa de salud que busca un pasante para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: A/B Testing, HubSpot.
+Modalidad híbrida en Santa Cruz.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-10-03
+Pasante Product Designer,Ceibo Digital,La Paz,https://example.com/radar-demo/empleos/180-pasante-product-designer,"Ceibo Digital es una empresa de energía que busca un pasante para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: HTML, CSS.
+Modalidad presencial en La Paz.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-11-12
+Líder Técnico DevOps Engineer,Pampa Data,Santa Cruz,https://example.com/radar-demo/empleos/181-lider-tecnico-devops-engineer,"Pampa Data es una empresa de educación que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Google Cloud, Kubernetes, GitHub Actions.
+Deseable: Terraform, Bash.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-11-30
+Junior Técnico de Soporte TI,Yungas Data,,https://example.com/radar-demo/empleos/182-junior-tecnico-de-soporte-ti,"Yungas Data es una empresa de banca que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Teamwork, Azure.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-15
+Junior Especialista en Marketing Digital,Charango Digital,Tarija,https://example.com/radar-demo/empleos/183-junior-especialista-en-marketing-digital,"Charango Digital es una empresa de energía que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: HubSpot, Excel.
+Modalidad híbrida en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-30
+Senior Desarrollador Frontend,Puna Sistemas,Sucre,https://example.com/radar-demo/empleos/184-senior-desarrollador-frontend,"Puna Sistemas es una empresa de logística que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Vue, TypeScript, Tailwind CSS.
+Deseable: Git, Next.js.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-12
+Junior Administrador de Bases de Datos,Puna Sistemas,,https://example.com/radar-demo/empleos/185-junior-administrador-de-bases-de-datos,"Puna Sistemas es una empresa de logística que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Oracle Database, SQL, Linux.
+Deseable: AWS, Security.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-14
+Senior Analista de Growth,Tunari Digital,Cochabamba,https://example.com/radar-demo/empleos/186-senior-analista-de-growth,"Tunari Digital es una empresa de agroindustria que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: A/B Testing, Excel.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-12
+Semi Senior Project Manager TI,Yungas Software,La Paz,https://example.com/radar-demo/empleos/187-semi-senior-project-manager-ti,"Yungas Software es una empresa de retail que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: Teamwork, Data Analysis.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-24
+Junior Analista de Seguridad Informática,Totora Soluciones,Santa Cruz,https://example.com/radar-demo/empleos/188-junior-analista-de-seguridad-informatica,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: Bash, Python.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-16
+Semi Senior Técnico de Soporte TI,Chiquitano Sistemas,,https://example.com/radar-demo/empleos/189-semi-senior-tecnico-de-soporte-ti,"Chiquitano Sistemas es una empresa de agroindustria que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, Bash, Communication.
+Deseable: Docker, Azure.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-04
+Junior Especialista en Marketing Digital,Chiquitano Labs,Oruro,https://example.com/radar-demo/empleos/190-junior-especialista-en-marketing-digital,"Chiquitano Labs es una empresa de salud que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: A/B Testing, HubSpot.
+Modalidad presencial en Oruro.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-06
+Junior Administrador de Sistemas,Patujú Labs,El Alto,https://example.com/radar-demo/empleos/191-junior-administrador-de-sistemas,"Patujú Labs es una empresa de retail que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Teamwork, Azure.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-09-28
+Junior Backend Developer,Salar Tech,Tarija,https://example.com/radar-demo/empleos/192-junior-backend-developer,"Salar Tech es una empresa de energía que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, MySQL, Microservices.
+Deseable: Docker, AWS.
+Modalidad híbrida en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-25
+Senior Desarrollador WordPress,Chiquitano Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/193-senior-desarrollador-wordpress,"Chiquitano Sistemas es una empresa de agroindustria que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con WordPress, MySQL, HTML.
+Deseable: Git, Linux.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-19
+Semi Senior Desarrollador de Soluciones con IA,Yungas Software,La Paz,https://example.com/radar-demo/empleos/194-semi-senior-desarrollador-de-soluciones-con-ia,"Yungas Software es una empresa de retail que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Python, LLMs, LangChain.
+Deseable: MLOps, PostgreSQL.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-13
+Junior Consultor Salesforce,Kantuta Soluciones,Santa Cruz,https://example.com/radar-demo/empleos/195-junior-consultor-salesforce,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Salesforce, SQL, Communication.
+Deseable: CRM, Excel.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-11
+Semi Senior Analista Funcional ERP,Patujú Sistemas,Potosí,https://example.com/radar-demo/empleos/196-semi-senior-analista-funcional-erp,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con SAP, SQL, Communication.
+Deseable: Excel, CRM.
+Modalidad híbrida en Potosí.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-08
+Senior Full Stack Developer,Ceibo Digital,Sucre,https://example.com/radar-demo/empleos/197-senior-full-stack-developer,"Ceibo Digital es una empresa de energía que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con React, Node.js, MongoDB.
+Deseable: Docker, TypeScript.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-23
+Senior Ingeniero de Machine Learning,Salar Tech,Santa Cruz,https://example.com/radar-demo/empleos/198-senior-ingeniero-de-machine-learning,"Salar Tech es una empresa de energía que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, pandas.
+Deseable: SQL, MLOps.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-24
+Junior Ingeniero de Machine Learning,Chiquitano Sistemas,Potosí,https://example.com/radar-demo/empleos/199-junior-ingeniero-de-machine-learning,"Chiquitano Sistemas es una empresa de agroindustria que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, Machine Learning, scikit-learn.
+Deseable: MLOps, SQL.
+Modalidad presencial en Potosí.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-19
+Líder Técnico Desarrollador Web PHP,Salar Sistemas,Cochabamba,https://example.com/radar-demo/empleos/200-lider-tecnico-desarrollador-web-php,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con WordPress, MySQL, HTML.
+Deseable: Linux, Git.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-10-08
+Líder Técnico Analista de Growth,Achachila Sistemas,Oruro,https://example.com/radar-demo/empleos/201-lider-tecnico-analista-de-growth,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: A/B Testing, Excel.
+Modalidad híbrida en Oruro.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-10-09
+Junior Desarrollador Web PHP,Totora Cloud,Cochabamba,https://example.com/radar-demo/empleos/202-junior-desarrollador-web-php,"Totora Cloud es una empresa de salud que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Laravel, MySQL, HTML.
+Deseable: SEO, Git.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-04
+Senior Data Engineer,Sajama Data,,https://example.com/radar-demo/empleos/203-senior-data-engineer,"Sajama Data es una empresa de educación que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Scala, SQL, dbt.
+Deseable: Docker, BigQuery.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-04
+Senior Científico de Datos,Pampa Data,La Paz,https://example.com/radar-demo/empleos/204-senior-cientifico-de-datos,"Pampa Data es una empresa de educación que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, PyTorch.
+Deseable: SQL, Statistics.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-13
+Semi Senior Ingeniero Full Stack,Charango Digital,,https://example.com/radar-demo/empleos/205-semi-senior-ingeniero-full-stack,"Charango Digital es una empresa de energía que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Angular, Laravel, MySQL.
+Deseable: TypeScript, CI/CD.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-17
+Senior Analista QA,Charango Labs,Oruro,https://example.com/radar-demo/empleos/206-senior-analista-qa,"Charango Labs es una empresa de retail que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Testing, Cypress, Java.
+Deseable: Jira, Git.
+Modalidad presencial en Oruro.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-20
+Senior Mobile Developer,Totora Cloud,,https://example.com/radar-demo/empleos/207-senior-mobile-developer,"Totora Cloud es una empresa de salud que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Flutter, REST APIs, Git.
+Deseable: Android, Testing.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-08
+Junior Especialista en Marketing Digital,Patujú Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/208-junior-especialista-en-marketing-digital,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Social Media, Google Analytics, SEO.
+Deseable: A/B Testing, HubSpot.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-30
+Semi Senior Especialista en Ciberseguridad,Ceibo Tech,El Alto,https://example.com/radar-demo/empleos/209-semi-senior-especialista-en-ciberseguridad,"Ceibo Tech es una empresa de banca que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Python, Bash.
+Modalidad híbrida en El Alto.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-09-18
+Senior Desarrollador Mobile,Totora Cloud,,https://example.com/radar-demo/empleos/210-senior-desarrollador-mobile,"Totora Cloud es una empresa de salud que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Swift, REST APIs, Git.
+Deseable: Testing, Android.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-20
+Semi Senior Administrador de Bases de Datos,Charango Data,,https://example.com/radar-demo/empleos/211-semi-senior-administrador-de-bases-de-datos,"Charango Data es una empresa de agroindustria que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con PostgreSQL, SQL, Linux.
+Deseable: Security, Bash.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-19
+Senior Ingeniero de Plataforma,Kantuta Soluciones,Cochabamba,https://example.com/radar-demo/empleos/212-senior-ingeniero-de-plataforma,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Google Cloud, Kubernetes, GitHub Actions.
+Deseable: Observability, Linux.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-18
+Semi Senior Consultor SAP,Sajama Data,Cochabamba,https://example.com/radar-demo/empleos/213-semi-senior-consultor-sap,"Sajama Data es una empresa de educación que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Salesforce, SQL, Communication.
+Deseable: CRM, Excel.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-16
+Semi Senior Frontend Developer,Charango Data,La Paz,https://example.com/radar-demo/empleos/214-semi-senior-frontend-developer,"Charango Data es una empresa de agroindustria que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con React, TypeScript, Tailwind CSS.
+Deseable: Testing, Figma.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-05
+Semi Senior Full Stack Developer,Aguayo Digital,,https://example.com/radar-demo/empleos/215-semi-senior-full-stack-developer,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Angular, Laravel, PostgreSQL.
+Deseable: CI/CD, TypeScript.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-06
+Junior Ingeniero Full Stack,Patujú Labs,,https://example.com/radar-demo/empleos/216-junior-ingeniero-full-stack,"Patujú Labs es una empresa de retail que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con React, Django, MongoDB.
+Deseable: AWS, Docker.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-05
+Senior Científico de Datos,Yungas Digital,Potosí,https://example.com/radar-demo/empleos/217-senior-cientifico-de-datos,"Yungas Digital es una empresa de agroindustria que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, TensorFlow.
+Deseable: LLMs, SQL.
+Modalidad híbrida en Potosí.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-14
+Senior Desarrollador WordPress,Yungas Software,Santa Cruz,https://example.com/radar-demo/empleos/218-senior-desarrollador-wordpress,"Yungas Software es una empresa de retail que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con WordPress, MySQL, CSS.
+Deseable: Git, SEO.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-07
+Senior DBA,Charango Digital,La Paz,https://example.com/radar-demo/empleos/219-senior-dba,"Charango Digital es una empresa de energía que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con MySQL, SQL, Linux.
+Deseable: Security, Bash.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-31
+Junior Especialista en Marketing Digital,Achachila Sistemas,,https://example.com/radar-demo/empleos/220-junior-especialista-en-marketing-digital,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: HubSpot, Excel.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-20
+Junior Project Manager TI,Charango Labs,La Paz,https://example.com/radar-demo/empleos/221-junior-project-manager-ti,"Charango Labs es una empresa de retail que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Agile, Jira, Leadership.
+Deseable: English, Data Analysis.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-08
+Semi Senior Administrador de Sistemas,Pampa Labs,,https://example.com/radar-demo/empleos/222-semi-senior-administrador-de-sistemas,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, Bash, Problem Solving.
+Deseable: Teamwork, Azure.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-20
+Líder Técnico Desarrollador Web PHP,Yungas Tech,Cochabamba,https://example.com/radar-demo/empleos/223-lider-tecnico-desarrollador-web-php,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Laravel, MySQL, CSS.
+Deseable: Linux, SEO.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-27
+Senior Desarrollador Mobile,Kantuta Soluciones,El Alto,https://example.com/radar-demo/empleos/224-senior-desarrollador-mobile,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Swift, REST APIs, Git.
+Deseable: iOS, Firebase.
+Modalidad híbrida en El Alto.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-17
+Senior Desarrollador de Soluciones con IA,Salar Software,La Paz,https://example.com/radar-demo/empleos/225-senior-desarrollador-de-soluciones-con-ia,"Salar Software es una empresa de retail que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, LLMs, OpenAI API.
+Deseable: FastAPI, PostgreSQL.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-09-29
+Senior Ingeniero DevOps,Patujú Sistemas,Sucre,https://example.com/radar-demo/empleos/226-senior-ingeniero-devops,"Patujú Sistemas es una empresa de telecomunicaciones que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Azure, Kubernetes, CI/CD.
+Deseable: Linux, Terraform.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-01
+Senior Ingeniero Frontend,Illimani Digital,La Paz,https://example.com/radar-demo/empleos/227-senior-ingeniero-frontend,"Illimani Digital es una empresa de salud que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Angular, JavaScript, CSS.
+Deseable: Testing, Next.js.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-27
+Pasante Ingeniero de Machine Learning,Tunari Digital,Cochabamba,https://example.com/radar-demo/empleos/228-pasante-ingeniero-de-machine-learning,"Tunari Digital es una empresa de agroindustria que busca un pasante para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Python, Machine Learning, PyTorch.
+Deseable: MLOps, SQL.
+Modalidad presencial en Cochabamba.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-10-02
+Senior Data Scientist,Yungas Tech,,https://example.com/radar-demo/empleos/229-senior-data-scientist,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, TensorFlow.
+Deseable: LLMs, SQL.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-21
+Junior Frontend Developer,Yungas Tech,,https://example.com/radar-demo/empleos/230-junior-frontend-developer,"Yungas Tech es una empresa de telecomunicaciones que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Vue, TypeScript, CSS.
+Deseable: Figma, Git.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-25
+Semi Senior DevOps Engineer,Totora Digital,,https://example.com/radar-demo/empleos/231-semi-senior-devops-engineer,"Totora Digital es una empresa de educación que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con AWS, Kubernetes, GitHub Actions.
+Deseable: Bash, Linux.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-11
+Senior Product Owner,Mojeño Soluciones,,https://example.com/radar-demo/empleos/232-senior-product-owner,"Mojeño Soluciones es una empresa de seguros que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: English, Data Analysis.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-18
+Senior Mobile Developer,Salar Tech,Santa Cruz,https://example.com/radar-demo/empleos/233-senior-mobile-developer,"Salar Tech es una empresa de energía que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Kotlin, REST APIs, Git.
+Deseable: Firebase, iOS.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-25
+Junior Mobile Developer,Totora Digital,,https://example.com/radar-demo/empleos/234-junior-mobile-developer,"Totora Digital es una empresa de educación que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Kotlin, REST APIs, Git.
+Deseable: Testing, Android.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-09-30
+Semi Senior Ingeniero DevOps,Achachila Soluciones,,https://example.com/radar-demo/empleos/235-semi-senior-ingeniero-devops,"Achachila Soluciones es una empresa de energía que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Azure, Kubernetes, CI/CD.
+Deseable: Linux, Terraform.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-30
+Junior Desarrollador Backend,Chiquitano Sistemas,La Paz,https://example.com/radar-demo/empleos/236-junior-desarrollador-backend,"Chiquitano Sistemas es una empresa de agroindustria que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Java, MongoDB, Microservices.
+Deseable: Redis, AWS.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-17
+Junior Desarrollador Backend,Illimani Digital,Sucre,https://example.com/radar-demo/empleos/237-junior-desarrollador-backend,"Illimani Digital es una empresa de salud que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Go, MongoDB, REST APIs.
+Deseable: Git, Redis.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-20
+Semi Senior Soporte de Sistemas,Totora Digital,,https://example.com/radar-demo/empleos/238-semi-senior-soporte-de-sistemas,"Totora Digital es una empresa de educación que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, SQL, Problem Solving.
+Deseable: Teamwork, Docker.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-09
+Pasante Analista Funcional ERP,Aguayo Digital,Cochabamba,https://example.com/radar-demo/empleos/239-pasante-analista-funcional-erp,"Aguayo Digital es una empresa de energía que busca un pasante para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Salesforce, SQL, Communication.
+Deseable: English, CRM.
+Modalidad presencial en Cochabamba.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-12-07
+Senior Técnico de Soporte TI,Salar Sistemas,La Paz,https://example.com/radar-demo/empleos/240-senior-tecnico-de-soporte-ti,"Salar Sistemas es una empresa de salud que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Linux, Bash, Problem Solving.
+Deseable: Teamwork, Azure.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-05
+Senior Desarrollador Web PHP,Totora Cloud,Santa Cruz,https://example.com/radar-demo/empleos/241-senior-desarrollador-web-php,"Totora Cloud es una empresa de salud que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con WordPress, MySQL, JavaScript.
+Deseable: Linux, SEO.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-09-27
+Semi Senior Diseñador UX/UI,Pampa Software,,https://example.com/radar-demo/empleos/242-semi-senior-disenador-ux-ui,"Pampa Software es una empresa de logística que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: HTML, Agile.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-18
+Semi Senior Especialista en Marketing Digital,Achachila Sistemas,La Paz,https://example.com/radar-demo/empleos/243-semi-senior-especialista-en-marketing-digital,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: Excel, A/B Testing.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-09
+Semi Senior Full Stack Developer,Charango Digital,Santa Cruz,https://example.com/radar-demo/empleos/244-semi-senior-full-stack-developer,"Charango Digital es una empresa de energía que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con React, Node.js, MySQL.
+Deseable: Docker, AWS.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-22
+Semi Senior Desarrollador Web PHP,Illimani Digital,La Paz,https://example.com/radar-demo/empleos/245-semi-senior-desarrollador-web-php,"Illimani Digital es una empresa de salud que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con PHP, MySQL, HTML.
+Deseable: Linux, SEO.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-28
+Semi Senior Ingeniero de IA,Sajama Data,La Paz,https://example.com/radar-demo/empleos/246-semi-senior-ingeniero-de-ia,"Sajama Data es una empresa de educación que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Python, LLMs, OpenAI API.
+Deseable: FastAPI, PostgreSQL.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-19
+Líder Técnico Data Scientist,Salar Digital,Santa Cruz,https://example.com/radar-demo/empleos/247-lider-tecnico-data-scientist,"Salar Digital es una empresa de salud que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, TensorFlow.
+Deseable: SQL, Statistics.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-10-02
+Senior Desarrollador Web PHP,Achachila Sistemas,El Alto,https://example.com/radar-demo/empleos/248-senior-desarrollador-web-php,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con PHP, MySQL, HTML.
+Deseable: Linux, SEO.
+Modalidad presencial en El Alto.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-05
+Junior Desarrollador Full Stack,Charango Data,Cochabamba,https://example.com/radar-demo/empleos/249-junior-desarrollador-full-stack,"Charango Data es una empresa de agroindustria que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Vue, Node.js, MongoDB.
+Deseable: Docker, AWS.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-09-18
+Senior Analista de Seguridad Informática,Charango Data,Tarija,https://example.com/radar-demo/empleos/250-senior-analista-de-seguridad-informatica,"Charango Data es una empresa de agroindustria que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Security, Linux, AWS.
+Deseable: Bash, Python.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-06
+Junior Analista de Datos,Salar Labs,Cochabamba,https://example.com/radar-demo/empleos/251-junior-analista-de-datos,"Salar Labs es una empresa de fintech que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Tableau, Data Analysis.
+Deseable: Statistics, Google Analytics.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-04
+Junior Administrador de Bases de Datos,Achachila Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/252-junior-administrador-de-bases-de-datos,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL Server, SQL, Linux.
+Deseable: Bash, AWS.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-29
+Junior Frontend Developer,Yungas Digital,Tarija,https://example.com/radar-demo/empleos/253-junior-frontend-developer,"Yungas Digital es una empresa de agroindustria que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con React, JavaScript, Tailwind CSS.
+Deseable: Git, Figma.
+Modalidad híbrida en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-04
+Líder Técnico Desarrollador Web PHP,Patujú Labs,La Paz,https://example.com/radar-demo/empleos/254-lider-tecnico-desarrollador-web-php,"Patujú Labs es una empresa de retail que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con PHP, MySQL, JavaScript.
+Deseable: SEO, Git.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-12-14
+Semi Senior DevOps Engineer,Kantuta Soluciones,La Paz,https://example.com/radar-demo/empleos/255-semi-senior-devops-engineer,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Google Cloud, Kubernetes, GitHub Actions.
+Deseable: Bash, Terraform.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-04
+Junior Ingeniero de Calidad,Totora Soluciones,,https://example.com/radar-demo/empleos/256-junior-ingeniero-de-calidad,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con QA, Playwright, Python.
+Deseable: Git, CI/CD.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-09-29
+Pasante DBA,Charango Data,,https://example.com/radar-demo/empleos/257-pasante-dba,"Charango Data es una empresa de agroindustria que busca un pasante para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con SQL Server, SQL, Linux.
+Deseable: Bash, Security.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-10-27
+Senior Data Scientist,Salar Labs,Santa Cruz,https://example.com/radar-demo/empleos/258-senior-data-scientist,"Salar Labs es una empresa de fintech que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, pandas.
+Deseable: LLMs, SQL.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-07
+Pasante Ingeniero de IA,Achachila Sistemas,Cochabamba,https://example.com/radar-demo/empleos/259-pasante-ingeniero-de-ia,"Achachila Sistemas es una empresa de energía que busca un pasante para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Python, LLMs, NLP.
+Deseable: PostgreSQL, MLOps.
+Modalidad presencial en Cochabamba.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-09-28
+Junior Desarrollador de Apps Móviles,Pampa Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/260-junior-desarrollador-de-apps-moviles,"Pampa Sistemas es una empresa de logística que busca una persona para su equipo de aplicaciones móviles.
+Responsabilidades: publicar apps en tiendas; integrar pagos y notificaciones; optimizar la experiencia offline.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Flutter, REST APIs, Git.
+Deseable: Android, Firebase.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-11
+Junior Especialista en Marketing Digital,Ceibo Tech,La Paz,https://example.com/radar-demo/empleos/261-junior-especialista-en-marketing-digital,"Ceibo Tech es una empresa de banca que busca una persona para su equipo de marketing digital.
+Responsabilidades: gestionar campañas pagadas; medir conversiones; optimizar el SEO.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Digital Advertising, Google Analytics, SEO.
+Deseable: A/B Testing, Excel.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-27
+Semi Senior Product Designer,Patujú Labs,Sucre,https://example.com/radar-demo/empleos/262-semi-senior-product-designer,"Patujú Labs es una empresa de retail que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: CSS, HTML.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-29
+Líder Técnico Data Analyst,Kantuta Soluciones,La Paz,https://example.com/radar-demo/empleos/263-lider-tecnico-data-analyst,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con SQL, Tableau, Data Analysis.
+Deseable: Statistics, Google Analytics.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-11-12
+Pasante Administrador de Sistemas,Ceibo Tech,Cochabamba,https://example.com/radar-demo/empleos/264-pasante-administrador-de-sistemas,"Ceibo Tech es una empresa de banca que busca un pasante para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Linux, SQL, Communication.
+Deseable: Docker, Teamwork.
+Modalidad híbrida en Cochabamba.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-11-14
+Junior Administrador de Sistemas,Puna Sistemas,La Paz,https://example.com/radar-demo/empleos/265-junior-administrador-de-sistemas,"Puna Sistemas es una empresa de logística que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Linux, Bash, Communication.
+Deseable: Docker, Azure.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-08
+Junior Consultor Salesforce,Kantuta Soluciones,Tarija,https://example.com/radar-demo/empleos/266-junior-consultor-salesforce,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Salesforce, SQL, Communication.
+Deseable: CRM, Excel.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-24
+Senior Científico de Datos,Yungas Software,Cochabamba,https://example.com/radar-demo/empleos/267-senior-cientifico-de-datos,"Yungas Software es una empresa de retail que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, TensorFlow.
+Deseable: LLMs, Statistics.
+Modalidad híbrida en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-12-12
+Semi Senior Técnico de Soporte TI,Patujú Labs,,https://example.com/radar-demo/empleos/268-semi-senior-tecnico-de-soporte-ti,"Patujú Labs es una empresa de retail que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Linux, SQL, Communication.
+Deseable: Teamwork, Docker.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-18
+Junior Analista de Datos,Kantuta Soluciones,La Paz,https://example.com/radar-demo/empleos/269-junior-analista-de-datos,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Looker, Excel.
+Deseable: Statistics, Google Analytics.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-03
+Senior Desarrollador Frontend,Chiquitano Digital,Santa Cruz,https://example.com/radar-demo/empleos/270-senior-desarrollador-frontend,"Chiquitano Digital es una empresa de fintech que busca una persona para su equipo de producto digital.
+Responsabilidades: construir interfaces web accesibles; integrar APIs REST; cuidar el rendimiento.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Angular, JavaScript, CSS.
+Deseable: Testing, Next.js.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-02
+Junior Ingeniero de IA,Chiquitano Labs,Tarija,https://example.com/radar-demo/empleos/271-junior-ingeniero-de-ia,"Chiquitano Labs es una empresa de salud que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con TypeScript, LLMs, LangChain.
+Deseable: MLOps, Docker.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-08
+Junior DBA,Achachila Sistemas,Santa Cruz,https://example.com/radar-demo/empleos/272-junior-dba,"Achachila Sistemas es una empresa de energía que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con PostgreSQL, SQL, Linux.
+Deseable: AWS, Bash.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-27
+Semi Senior Ingeniero de Plataforma,Pampa Labs,La Paz,https://example.com/radar-demo/empleos/273-semi-senior-ingeniero-de-plataforma,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con AWS, Kubernetes, GitLab CI.
+Deseable: Observability, Linux.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-28
+Junior Analista de Seguridad Informática,Pampa Data,La Paz,https://example.com/radar-demo/empleos/274-junior-analista-de-seguridad-informatica,"Pampa Data es una empresa de educación que busca una persona para su equipo de seguridad.
+Responsabilidades: monitorear incidentes; auditar configuraciones; capacitar a los equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Security, Linux, Azure.
+Deseable: Bash, Python.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-06
+Pasante Desarrollador de Soluciones con IA,Sajama Data,La Paz,https://example.com/radar-demo/empleos/275-pasante-desarrollador-de-soluciones-con-ia,"Sajama Data es una empresa de educación que busca un pasante para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con TypeScript, LLMs, NLP.
+Deseable: MLOps, PostgreSQL.
+Modalidad presencial en La Paz.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-10-09
+Junior Ingeniero DevOps,Aguayo Digital,Santa Cruz,https://example.com/radar-demo/empleos/276-junior-ingeniero-devops,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Azure, Kubernetes, GitHub Actions.
+Deseable: Bash, Observability.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-12-01
+Junior Soporte de Sistemas,Salar Tech,Cochabamba,https://example.com/radar-demo/empleos/277-junior-soporte-de-sistemas,"Salar Tech es una empresa de energía que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Linux, Bash, Problem Solving.
+Deseable: Azure, Teamwork.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-14
+Senior Ingeniero de Datos,Salar Software,Santa Cruz,https://example.com/radar-demo/empleos/278-senior-ingeniero-de-datos,"Salar Software es una empresa de retail que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Scala, SQL, Apache Airflow.
+Deseable: Snowflake, BigQuery.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-12-08
+Junior Ingeniero de IA,Ceibo Digital,,https://example.com/radar-demo/empleos/279-junior-ingeniero-de-ia,"Ceibo Digital es una empresa de energía que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Python, LLMs, NLP.
+Deseable: PostgreSQL, MLOps.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-10-20
+Senior Diseñador UX/UI,Yungas Labs,,https://example.com/radar-demo/empleos/280-senior-disenador-ux-ui,"Yungas Labs es una empresa de logística que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: HTML, CSS.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-30
+Semi Senior Desarrollador de Soluciones con IA,Charango Data,,https://example.com/radar-demo/empleos/281-semi-senior-desarrollador-de-soluciones-con-ia,"Charango Data es una empresa de agroindustria que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con TypeScript, LLMs, OpenAI API.
+Deseable: PostgreSQL, FastAPI.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-12-08
+Senior Administrador de Bases de Datos,Pampa Software,Cochabamba,https://example.com/radar-demo/empleos/282-senior-administrador-de-bases-de-datos,"Pampa Software es una empresa de logística que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con SQL Server, SQL, Linux.
+Deseable: Bash, Security.
+Modalidad presencial en Cochabamba.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-18
+Junior Data Analyst,Aguayo Software,,https://example.com/radar-demo/empleos/283-junior-data-analyst,"Aguayo Software es una empresa de retail que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Looker, Data Analysis.
+Deseable: Google Analytics, Statistics.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-11-22
+Semi Senior Desarrollador Web PHP,Charango Digital,La Paz,https://example.com/radar-demo/empleos/284-semi-senior-desarrollador-web-php,"Charango Digital es una empresa de energía que busca una persona para su equipo de sitios web.
+Responsabilidades: mantener sitios corporativos; desarrollar plugins; mejorar el SEO técnico.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Laravel, MySQL, HTML.
+Deseable: Linux, Git.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-10-31
+Senior Analista QA,Chiquitano Sistemas,,https://example.com/radar-demo/empleos/285-senior-analista-qa,"Chiquitano Sistemas es una empresa de agroindustria que busca una persona para su equipo de calidad de software.
+Responsabilidades: automatizar pruebas end-to-end; definir casos de prueba; reportar defectos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Testing, Playwright, Java.
+Deseable: Git, Agile.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-29
+Senior Científico de Datos,Kantuta Soluciones,,https://example.com/radar-demo/empleos/286-senior-cientifico-de-datos,"Kantuta Soluciones es una empresa de agroindustria que busca una persona para su equipo de analítica avanzada.
+Responsabilidades: entrenar modelos predictivos; evaluar experimentos; llevar modelos a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, Machine Learning, scikit-learn.
+Deseable: LLMs, SQL.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-09-19
+Senior Ingeniero de Datos,Totora Soluciones,La Paz,https://example.com/radar-demo/empleos/287-senior-ingeniero-de-datos,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de datos.
+Responsabilidades: construir pipelines ETL; modelar el data warehouse; garantizar la calidad de datos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, SQL, Apache Airflow.
+Deseable: Docker, AWS.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-11-14
+Senior Diseñador UX/UI,Aguayo Digital,Tarija,https://example.com/radar-demo/empleos/288-senior-disenador-ux-ui,"Aguayo Digital es una empresa de energía que busca una persona para su equipo de diseño de producto.
+Responsabilidades: diseñar flujos y prototipos; realizar pruebas con usuarios; mantener el design system.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Figma, UX/UI Design, Communication.
+Deseable: Agile, CSS.
+Modalidad presencial en Tarija.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-30
+Líder Técnico Analista de Datos,Totora Soluciones,La Paz,https://example.com/radar-demo/empleos/289-lider-tecnico-analista-de-datos,"Totora Soluciones es una empresa de educación que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con SQL, Looker, Excel.
+Deseable: Statistics, Google Analytics.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-09-28
+Semi Senior Ingeniero de Plataforma,Salar Tech,,https://example.com/radar-demo/empleos/290-semi-senior-ingeniero-de-plataforma,"Salar Tech es una empresa de energía que busca una persona para su equipo de infraestructura.
+Responsabilidades: automatizar despliegues; mantener clusters; mejorar la observabilidad.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con Google Cloud, Kubernetes, GitHub Actions.
+Deseable: Terraform, Observability.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-26
+Pasante Soporte de Sistemas,Pampa Data,Cochabamba,https://example.com/radar-demo/empleos/291-pasante-soporte-de-sistemas,"Pampa Data es una empresa de educación que busca un pasante para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Linux, Bash, Problem Solving.
+Deseable: Teamwork, Docker.
+Modalidad híbrida en Cochabamba.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario a convenir.",2026-10-06
+Pasante Consultor Salesforce,Salar Sistemas,Cochabamba,https://example.com/radar-demo/empleos/292-pasante-consultor-salesforce,"Salar Sistemas es una empresa de salud que busca un pasante para su equipo de sistemas empresariales.
+Responsabilidades: parametrizar módulos; levantar requerimientos; capacitar usuarios clave.
+Requisitos: Estudiantes de los últimos semestres de Ingeniería de Sistemas, Informática o afines. Experiencia con Salesforce, SQL, Communication.
+Deseable: CRM, English.
+Modalidad presencial en Cochabamba.
+Pasantía de 6 meses con posibilidad de contratación.
+Salario: Bs 1500 a Bs 2500 mensuales.",2026-09-26
+Senior Administrador de Sistemas,Kantuta Sistemas,La Paz,https://example.com/radar-demo/empleos/293-senior-administrador-de-sistemas,"Kantuta Sistemas es una empresa de retail que busca una persona para su equipo de tecnologías de la información.
+Responsabilidades: atender a usuarios internos; administrar servidores; gestionar inventario de equipos.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Linux, SQL, Problem Solving.
+Deseable: Azure, Teamwork.
+Modalidad híbrida en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-02
+Senior Administrador de Bases de Datos,Yungas Data,Santa Cruz,https://example.com/radar-demo/empleos/294-senior-administrador-de-bases-de-datos,"Yungas Data es una empresa de banca que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con PostgreSQL, SQL, Linux.
+Deseable: Security, Bash.
+Modalidad híbrida en Santa Cruz.
+Contrato a tiempo completo.
+Salario: Bs 11000 a Bs 17000 mensuales.",2026-10-04
+Junior Analista de BI,Pampa Sistemas,La Paz,https://example.com/radar-demo/empleos/295-junior-analista-de-bi,"Pampa Sistemas es una empresa de logística que busca una persona para su equipo de inteligencia de negocios.
+Responsabilidades: construir tableros; analizar indicadores comerciales; presentar hallazgos a gerencia.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con SQL, Looker, Excel.
+Deseable: Python, Google Analytics.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-09-19
+Senior Desarrollador de Soluciones con IA,Pampa Labs,Santa Cruz,https://example.com/radar-demo/empleos/296-senior-desarrollador-de-soluciones-con-ia,"Pampa Labs es una empresa de agroindustria que busca una persona para su equipo de inteligencia artificial.
+Responsabilidades: integrar LLMs en productos; construir flujos RAG; medir la calidad de respuestas.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Python, LLMs, OpenAI API.
+Deseable: Docker, MLOps.
+Modalidad presencial en Santa Cruz.
+Contrato a tiempo completo.
+Salario a convenir.",2026-11-02
+Líder Técnico Ingeniero de Software Backend,Patujú Labs,Sucre,https://example.com/radar-demo/empleos/297-lider-tecnico-ingeniero-de-software-backend,"Patujú Labs es una empresa de retail que busca una persona para su equipo de plataforma.
+Responsabilidades: diseñar APIs REST; modelar bases de datos; mantener microservicios.
+Requisitos: Al menos 7 años de experiencia en un rol similar. Experiencia con Python, MongoDB, REST APIs.
+Deseable: Kafka, AWS.
+Modalidad presencial en Sucre.
+Contrato a tiempo completo.
+Salario: Bs 16000 a Bs 24000 mensuales.",2026-11-12
+Senior Full Stack Developer,Salar Software,,https://example.com/radar-demo/empleos/298-senior-full-stack-developer,"Salar Software es una empresa de retail que busca una persona para su equipo de producto.
+Responsabilidades: desarrollar funcionalidades de punta a punta; escribir pruebas; desplegar a producción.
+Requisitos: Al menos 5 años de experiencia en un rol similar. Experiencia con Vue, Spring Boot, PostgreSQL.
+Deseable: Git, AWS.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario a convenir.",2026-10-29
+Semi Senior Administrador de Bases de Datos,Aguayo Software,La Paz,https://example.com/radar-demo/empleos/299-semi-senior-administrador-de-bases-de-datos,"Aguayo Software es una empresa de retail que busca una persona para su equipo de bases de datos.
+Responsabilidades: optimizar consultas; administrar respaldos; asegurar la alta disponibilidad.
+Requisitos: Al menos 3 años de experiencia en un rol similar. Experiencia con PostgreSQL, SQL, Linux.
+Deseable: Bash, Security.
+Modalidad presencial en La Paz.
+Contrato a tiempo completo.
+Salario: Bs 7000 a Bs 11000 mensuales.",2026-11-28
+Junior Scrum Master,Totora Cloud,,https://example.com/radar-demo/empleos/300-junior-scrum-master,"Totora Cloud es una empresa de salud que busca una persona para su equipo de gestión de proyectos.
+Responsabilidades: facilitar ceremonias ágiles; priorizar el backlog; coordinar con negocio.
+Requisitos: Al menos 1 año de experiencia en un rol similar. Experiencia con Agile, Jira, Communication.
+Deseable: Data Analysis, Teamwork.
+Trabajo remoto desde cualquier ciudad de Bolivia.
+Contrato a tiempo completo.
+Salario: Bs 4000 a Bs 6500 mensuales.",2026-12-08

@@ -27,6 +27,13 @@ export interface CsvImportAdapterOptions {
   now?: () => Date;
 }
 
+/** Writes rows as RFC 4180 CSV (LF line endings); quotes a field only when it needs it. */
+export function formatCsv(rows: readonly (readonly string[])[]): string {
+  const field = (value: string) =>
+    /[",\r\n]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value;
+  return rows.map((row) => `${row.map(field).join(',')}\n`).join('');
+}
+
 /**
  * RFC 4180 parser: quoted fields may hold commas, newlines and doubled quotes.
  * Strips a UTF-8 BOM and drops blank lines.

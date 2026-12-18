@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'bun:test';
 import { contentHash } from '../core/content-hash';
 import type { RawJobInput } from '../types';
-import { CsvImportAdapter, parseCsv } from './csv-import';
+import { CsvImportAdapter, formatCsv, parseCsv } from './csv-import';
 
 const NOW = new Date('2026-12-18T12:00:00Z');
 const HEADER = 'title,company,city,url,description,published_at';
@@ -31,6 +31,18 @@ describe('parseCsv', () => {
 
   it('rejects an unterminated quoted field', () => {
     expect(() => parseCsv('a\n"open')).toThrow('Unterminated quoted field');
+  });
+});
+
+describe('formatCsv', () => {
+  it('quotes only the fields that need it and round-trips through parseCsv', () => {
+    const rows = [
+      ['a', 'b c', 'x, y'],
+      ['say "hi"', 'line\nbreak', ''],
+    ];
+    const text = formatCsv(rows);
+    expect(text).toBe('a,b c,"x, y"\n"say ""hi""","line\nbreak",\n');
+    expect(parseCsv(text)).toEqual(rows);
   });
 });
 

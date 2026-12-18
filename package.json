@@ -17,6 +17,9 @@
     "scrape": "bun run --filter @radar/api scrape",
     "process": "bun run --filter @radar/api process",
     "worker": "bun run --filter @radar/api worker",
+    "seed": "bun run --filter @radar/api seed",
+    "seed:export": "bun run --filter @radar/api seed:export",
+    "seed:demo-csv": "bun run --filter @radar/api seed:demo-csv",
     "db:migrate": "bun run --filter @radar/api db:migrate",
     "db:deploy": "bun run --filter @radar/api db:deploy"
   },
