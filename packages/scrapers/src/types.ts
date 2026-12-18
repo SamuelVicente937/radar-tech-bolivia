@@ -1,6 +1,5 @@
 export const SOURCE_NAME = {
   GETONBRD: 'getonbrd',
-  TOPTRABAJOS: 'toptrabajos',
   CSV: 'csv',
 } as const;
 
