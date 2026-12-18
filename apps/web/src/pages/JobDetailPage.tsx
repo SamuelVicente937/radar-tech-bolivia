@@ -5,6 +5,7 @@ import { QueryView } from '../components/feedback/QueryView';
 import { JobMeta, SkillBadges } from '../features/jobs/JobParts';
 import { api } from '../lib/api';
 import { formatPercent } from '../lib/format';
+import { originalOfferLabel } from '../lib/source';
 
 function JobBody({ job }: { job: JobDetail }) {
   const required = job.skills.filter((skill) => skill.required);
@@ -59,7 +60,7 @@ function JobBody({ job }: { job: JobDetail }) {
         rel="noopener noreferrer"
         className="inline-block rounded-md bg-ink px-4 py-2 text-sm font-medium text-white hover:bg-slate-800 dark:bg-white dark:text-ink dark:hover:bg-slate-200"
       >
-        Ver la oferta original en Get on Board
+        {originalOfferLabel(job.source)}
       </a>
     </article>
   );

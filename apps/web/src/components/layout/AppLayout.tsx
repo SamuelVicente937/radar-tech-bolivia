@@ -1,5 +1,6 @@
 import { NavLink, Outlet, ScrollRestoration } from 'react-router';
 import { cn } from '../../lib/cn';
+import { footerSourceNote } from '../../lib/source';
 import { THEME, useTheme } from '../../lib/theme';
 
 const IS_DEMO = import.meta.env.VITE_DEMO_MODE === 'true';
@@ -69,7 +70,7 @@ export function AppLayout() {
         <Outlet />
       </main>
       <footer className="mx-auto w-full max-w-6xl px-4 py-6 text-xs text-slate-500 dark:text-slate-400">
-        Fuente: ofertas públicas de Get on Board abiertas a Bolivia, procesadas con IA local.
+        {footerSourceNote(IS_DEMO)}
       </footer>
       <ScrollRestoration />
     </div>

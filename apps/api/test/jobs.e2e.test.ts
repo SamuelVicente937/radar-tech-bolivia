@@ -166,6 +166,7 @@ describe('GET /jobs', () => {
         country: 'BO',
         duplicateOfId: null,
       });
+      expect(res.body.source).toMatch(/^test-/);
     });
 
     it('returns 404 for an unknown id', async () => {
