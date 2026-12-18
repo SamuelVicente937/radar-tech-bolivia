@@ -1,5 +1,7 @@
+import { readFile } from 'node:fs/promises';
 import { Injectable, Logger } from '@nestjs/common';
 import {
+  CsvImportAdapter,
   GetOnBoardAdapter,
   HttpClient,
   RateLimiter,
@@ -28,8 +30,13 @@ export class ScrapeService {
     private readonly ingestion: IngestionService,
   ) {}
 
-  async run(source: SourceName, opts: FetchListingsOptions = {}): Promise<ScrapeSummary> {
-    return this.runWith(this.createAdapter(source), opts);
+  /** `file` is the CSV to import, required by the csv source. */
+  async run(
+    source: SourceName,
+    opts: FetchListingsOptions = {},
+    file?: string,
+  ): Promise<ScrapeSummary> {
+    return this.runWith(await this.createAdapter(source, file), opts);
   }
 
   /** Runs any adapter through the ingestion pipeline. Exposed so tests can inject a fake source. */
@@ -55,16 +62,15 @@ export class ScrapeService {
     return summary;
   }
 
-  private createAdapter(source: SourceName): SourceAdapter {
+  private async createAdapter(source: SourceName, file?: string): Promise<SourceAdapter> {
+    if (source === SOURCE_NAME.CSV) {
+      if (!file) throw new Error('The csv source needs a file to import.');
+      return new CsvImportAdapter({ content: await readFile(file, 'utf8') });
+    }
     const http = new HttpClient({
       userAgent: this.config.scraperUserAgent,
       rateLimiter: new RateLimiter({ delayMs: this.config.scraperDelayMs, jitterMs: JITTER_MS }),
     });
-    switch (source) {
-      case SOURCE_NAME.GETONBRD:
-        return new GetOnBoardAdapter({ http });
-      default:
-        throw new Error(`Source "${source}" is not implemented yet.`);
-    }
+    return new GetOnBoardAdapter({ http });
   }
 }

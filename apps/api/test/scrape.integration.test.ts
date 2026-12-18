@@ -1,6 +1,9 @@
 import 'reflect-metadata';
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'bun:test';
 import { randomUUID } from 'node:crypto';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import type { INestApplicationContext } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
 import {
@@ -124,5 +127,43 @@ describe('scrape → raw_jobs → queue (integration)', () => {
     expect(changed?.contentHash).not.toBe(before.find((r) => r.externalId === 'b')?.contentHash);
     // b is still queued from the first run; the "short" policy keeps a single queued job.
     expect(await queuedRawJobIds()).toEqual(before.map((r) => r.id).sort());
+  });
+
+  it('imports a CSV file through the same ingestion (source csv)', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'radar-csv-'));
+    const base = `https://csv-${randomUUID()}.test/jobs`;
+    const file = join(dir, 'jobs.csv');
+    await writeFile(
+      file,
+      [
+        'title,company,city,url,description,published_at',
+        `Dev React,Acme,La Paz,${base}/1,"React, TypeScript",2026-12-01`,
+        `QA,,,${base}/2,,`,
+      ].join('\n'),
+    );
+    const csvRows = () =>
+      prisma.rawJob.findMany({
+        where: { source: SOURCE_NAME.CSV, url: { startsWith: base } },
+        select: { id: true, url: true, status: true, payload: true },
+        orderBy: { url: 'asc' },
+      });
+
+    try {
+      const first = await scrape.run(SOURCE_NAME.CSV, {}, file);
+      const again = await scrape.run(SOURCE_NAME.CSV, {}, file);
+
+      expect(first).toMatchObject({ source: 'csv', total: 2, created: 2 });
+      expect(again).toMatchObject({ total: 2, created: 0, unchanged: 2 });
+      const rows = await csvRows();
+      expect(rows.map((r) => r.url)).toEqual([`${base}/1`, `${base}/2`]);
+      expect(rows.every((r) => r.status === 'PENDING')).toBe(true);
+      expect(rows[0]!.payload).toMatchObject({ title: 'Dev React', city: 'La Paz' });
+      expect(await queuedRawJobIds()).toEqual(rows.map((r) => r.id).sort());
+    } finally {
+      await prisma.rawJob.deleteMany({
+        where: { source: SOURCE_NAME.CSV, url: { startsWith: base } },
+      });
+      await rm(dir, { recursive: true, force: true });
+    }
   });
 });

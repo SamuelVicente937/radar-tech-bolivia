@@ -130,6 +130,16 @@ describe('buildJobInput (other sources)', () => {
     );
     expect(input.hints).toEqual({ title: 'QA Tester', company: 'Tigo' });
   });
+
+  it('takes publishedAt from the CSV published_at column', () => {
+    const input = buildJobInput('csv', { title: 'QA', published_at: '2026-12-01' });
+    expect(input.hints.publishedAt).toEqual(new Date('2026-12-01'));
+  });
+
+  it('ignores a published_at that is not a date', () => {
+    const input = buildJobInput('csv', { title: 'QA', published_at: 'soon' });
+    expect(input.hints.publishedAt).toBeUndefined();
+  });
 });
 
 describe('mergeWithHints', () => {

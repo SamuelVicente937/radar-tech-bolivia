@@ -12,6 +12,9 @@
     "scrape": "bun --env-file=../../.env src/scrape.ts",
     "process": "bun --env-file=../../.env src/process.ts",
     "worker": "bun --env-file=../../.env src/worker.ts",
+    "seed": "bun --env-file=../../.env src/seed.ts",
+    "seed:export": "bun --env-file=../../.env src/seed-export.ts",
+    "seed:demo-csv": "bun src/seed-demo-csv.ts",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy"

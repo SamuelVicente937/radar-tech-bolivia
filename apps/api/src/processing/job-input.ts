@@ -1,11 +1,17 @@
 import { SOURCE_NAME } from '@radar/scrapers';
 import { htmlToText } from './html-to-text';
-import { type JobInput, truncate } from './job-input.types';
+import { type JobHints, type JobInput, truncate } from './job-input.types';
 import { getOnBoardInput } from './sources/getonbrd.input';
 
 function stringField(payload: Record<string, unknown>, key: string): string | undefined {
   const value = payload[key];
   return typeof value === 'string' && value.trim() ? value.trim() : undefined;
+}
+
+function dateField(payload: Record<string, unknown>, key: string): Date | undefined {
+  const value = stringField(payload, key);
+  const date = value ? new Date(value) : undefined;
+  return date && !Number.isNaN(date.getTime()) ? date : undefined;
 }
 
 /** Fallback for sources without a dedicated mapper (e.g. the CSV columns of spec §5.2). */
@@ -18,6 +24,7 @@ function genericInput(payload: unknown): JobInput {
   const company = stringField(record, 'company');
   const city = stringField(record, 'city');
   const description = stringField(record, 'description');
+  const publishedAt = dateField(record, 'published_at');
   if (!title && !description) return { text: truncate(JSON.stringify(payload)), hints: {} };
 
   const lines = [
@@ -26,7 +33,9 @@ function genericInput(payload: unknown): JobInput {
     `Location: ${city ?? 'not stated'}`,
     `Description: ${htmlToText(description).replace(/\n/g, ' ')}`,
   ];
-  return { text: truncate(lines.join('\n')), hints: { title, company } };
+  const hints: JobHints = { title, company };
+  if (publishedAt) hints.publishedAt = publishedAt;
+  return { text: truncate(lines.join('\n')), hints };
 }
 
 export function buildJobInput(source: string, payload: unknown): JobInput {

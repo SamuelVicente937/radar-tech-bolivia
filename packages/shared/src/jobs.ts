@@ -70,6 +70,8 @@ export const JobDetail = JobListItem.extend({
   url: z.string(),
   country: z.string(),
   duplicateOfId: z.string().nullable(),
+  /** Where the job came from (`getonbrd`, `csv`...): decides the attribution shown. */
+  source: z.string(),
 });
 
 export type JobDetail = z.infer<typeof JobDetail>;

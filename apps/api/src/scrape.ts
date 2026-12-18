@@ -12,7 +12,9 @@ async function main(): Promise<void> {
     logger: ['log', 'warn', 'error'],
   });
   try {
-    await app.get(ScrapeService).run(args.source, { maxPages: args.maxPages, since: args.since });
+    await app
+      .get(ScrapeService)
+      .run(args.source, { maxPages: args.maxPages, since: args.since }, args.file);
   } finally {
     await app.close();
   }

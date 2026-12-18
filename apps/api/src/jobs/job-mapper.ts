@@ -30,6 +30,7 @@ export const JOB_DETAIL_SELECT = {
   url: true,
   country: true,
   duplicateOfId: true,
+  rawJob: { select: { source: true } },
 } satisfies Prisma.JobSelect;
 
 type JobListRow = Prisma.JobGetPayload<{ select: typeof JOB_LIST_SELECT }>;
@@ -74,5 +75,6 @@ export function toJobDetail(row: JobDetailRow): JobDetail {
     url: row.url,
     country: row.country,
     duplicateOfId: row.duplicateOfId,
+    source: row.rawJob.source,
   };
 }
