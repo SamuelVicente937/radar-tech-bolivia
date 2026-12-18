@@ -20,7 +20,7 @@ Plataforma que **recolecta ofertas de empleo tech en Bolivia**, las **procesa co
 | # | Fuente | Tipo | Estado | Notas |
 |---|--------|------|--------|-------|
 | 1 | **Get on Board** | API pública `GET https://www.getonbrd.com/api/v0/search/jobs` | ✅ Fuente principal | Params: `query`, `country_code` (ISO **alpha-2**: `BO`; `BOL` devuelve 422), `page`, `per_page` (1–120), `lang`, `remote`, `expand`. Sin auth (confirmado en su OpenAPI). Existe sandbox `https://sandbox.getonbrd.dev`. `country_code=BO` ya devuelve las remotas abiertas a Bolivia. **Términos de uso con condiciones** → ver `docs/adr/0002-getonbrd-source.md`. |
-| 2 | **TopTrabajos** (`toptrabajos.com/bo/empleos`) | Scraping HTML | ✅ Segunda fuente | robots.txt permite `/empleos`; **prohíbe** `/ofertas-de-trabajo/`, `/api/`, `/empresa/`, `/perfil`. Tiene `sitemap.xml`. Revisar términos de uso antes. |
+| 2 | **TopTrabajos** (`toptrabajos.com/bo/empleos`) | Scraping HTML | ❌ Descartada | robots.txt permite `/empleos`, pero sus términos prohíben el "rastreo automatizado no autorizado" y copiar el servicio sin permiso escrito. Solo vía importación CSV. Ver `docs/adr/0006-demo-seed.md`. |
 | 3 | **Computrabajo Bolivia** (`bo.computrabajo.com`) | Scraping HTML | ⚠️ Pendiente | No se pudo leer su robots.txt. **No scrapear hasta revisarlo manualmente** junto con sus términos. |
 | 4 | LinkedIn / Jooble / Indeed | — | ❌ No scrapear | Prohíben scraping. Solo vía **importación manual CSV** (ver 5.4). |
 | 5 | Convocatorias de pasantías (AGETIC, GIZ, bancos, universidades) | PDFs / manual | 🔜 Fase posterior | Importación manual; útil para una sección "Pasantías". |
@@ -62,7 +62,7 @@ Plataforma que **recolecta ofertas de empleo tech en Bolivia**, las **procesa co
 
 ```
                 ┌──────────────┐
-  cron diario → │   Scrapers   │  (getonbrd, toptrabajos, csv-import)
+  cron diario → │   Scrapers   │  (getonbrd, csv-import)  
                 └──────┬───────┘
                        │ guarda crudo
                        ▼
@@ -130,12 +130,12 @@ radar-tech-bolivia/
 ├─ packages/
 │  ├─ scrapers/               # un adaptador por fuente
 │  │  ├─ src/sources/getonbrd.ts
-│  │  ├─ src/sources/toptrabajos.ts
 │  │  ├─ src/sources/csv-import.ts
 │  │  └─ src/core/            # rate limiter, http client, robots check
 │  └─ shared/                 # tipos y schemas Zod compartidos
 ├─ data/
 │  ├─ seed/jobs.seed.json     # ~300 ofertas YA procesadas (para demo)
+│  ├─ seed/demo-jobs.csv      # ofertas sintéticas de origen del seed (ADR 0006)
 │  └─ skills-catalog.json     # catálogo canónico de skills + alias
 ├─ docker-compose.yml
 ├─ .env.example
@@ -146,7 +146,7 @@ radar-tech-bolivia/
 ### 5.1 Contrato de un scraper
 ```ts
 export interface SourceAdapter {
-  name: 'getonbrd' | 'toptrabajos' | 'csv';
+  name: 'getonbrd' | 'csv';
   fetchListings(opts: { since?: Date; maxPages?: number }): AsyncIterable<RawJobInput>;
 }
 
@@ -398,7 +398,15 @@ bun run scrape --source=getonbrd
 bun run worker        # procesa la cola con el LLM configurado
 ```
 
-`seed` genera los embeddings con `mock` si no hay proveedor disponible, o los trae precalculados en el JSON (preferido).
+`seed` trae los embeddings precalculados en el JSON: no necesita LLM. El seed son ofertas **sintéticas** (empresas inventadas, URLs de `example.com`) procesadas con el pipeline real, porque los términos de Get on Board no permiten un seed estático (ver `docs/adr/0006-demo-seed.md`).
+
+**Regenerar el seed (opcional, con Ollama):**
+```bash
+bun run seed:demo-csv                                        # data/seed/demo-jobs.csv
+bun run scrape --source=csv --file=data/seed/demo-jobs.csv   # en una base aparte
+bun run process
+bun run seed:export                                          # data/seed/jobs.seed.json
+```
 
 ---
 
@@ -434,7 +442,7 @@ bun run worker        # procesa la cola con el LLM configurado
 - ✅ Subir un CV en PDF devuelve un ranking coherente y los skills faltantes en menos de 15 s con Ollama local.
 
 ### Fase 7 — Segunda fuente + seed
-- Adaptador `toptrabajos` (respetando robots.txt) + importador CSV.
+- ~~Adaptador `toptrabajos`~~ descartado por sus términos de uso (ADR 0006) + importador CSV.
 - Exportar `jobs.seed.json` (~300 ofertas procesadas) + comando `seed`.
 - ✅ Clonar en limpio → `seed` → dashboard funcionando sin Ollama.
 
@@ -460,7 +468,7 @@ bun run worker        # procesa la cola con el LLM configurado
 ## 14. Pendientes por verificar manualmente
 
 - [x] Confirmar en la doc oficial de Get on Board que `/search/jobs` no requiere token, los límites de uso y si `country_code=BOL` funciona. → Sin token, sin rate limit documentado, se usa `BO` (alpha-2). Ver ADR 0002.
-- [ ] Leer los términos de uso de TopTrabajos.
+- [x] Leer los términos de uso de TopTrabajos. → Prohíben el "rastreo automatizado no autorizado": no se scrapea. Ver ADR 0006.
 - [ ] Revisar el robots.txt y los términos de Computrabajo Bolivia antes de decidir si se incluye.
 - [x] Probar qué modelo de Ollama rinde mejor en la RTX disponible (calidad del JSON vs. velocidad). → `qwen3.5:9b` (Q4): 59/59 válidas, ~5 s por oferta. Ver ADR 0003.
 
